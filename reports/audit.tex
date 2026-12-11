@@ -1,0 +1,94 @@
+% !TEX program = xelatex
+% Compile twice with XeLaTeX. All figures below are aggregate observations.
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,left=23mm,right=23mm,top=22mm,bottom=21mm,footskip=11mm]{geometry}
+\usepackage{fontspec}
+\usepackage[russian]{babel}
+\usepackage[table]{xcolor}
+\usepackage{array,tabularx,booktabs}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+\setmainfont{DejaVu Serif}
+\setsansfont{DejaVu Sans}
+\setmonofont[Scale=0.86]{DejaVu Sans Mono}
+\definecolor{ink}{HTML}{182B38}
+\definecolor{teal}{HTML}{11625D}
+\definecolor{pale}{HTML}{E7F1EF}
+\definecolor{muted}{HTML}{49616C}
+\hypersetup{colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Проверка ответов моделей о молекулах},pdfauthor={}}
+\pagestyle{fancy}\fancyhf{}
+\fancyfoot[L]{\sffamily\footnotesize\color{muted}Аудит молекулярной генерации}
+\fancyfoot[R]{\sffamily\footnotesize\color{muted}\thepage\,/\,2}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.3pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4.5pt}
+\setlength{\tabcolsep}{6pt}\renewcommand{\arraystretch}{1.25}
+\setlength{\emergencystretch}{1.5em}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\sectiontitle}[1]{\par\vspace{6pt}{\sffamily\bfseries\large\color{ink}#1\par}\vspace{1pt}}
+\newcommand{\tagline}[1]{{\sffamily\bfseries\small\color{teal}#1\par}\vspace{4pt}}
+\newcommand{\heading}[1]{{\sffamily\bfseries\fontsize{23}{28}\selectfont\color{ink}#1\par}\vspace{6pt}}
+\newcommand{\databox}[2]{\begin{minipage}[t]{0.305\linewidth}
+  {\sffamily\bfseries\fontsize{22}{25}\selectfont\color{teal}#1\par}
+  {\sffamily\small\raggedright\color{ink}#2\par}\end{minipage}}
+\begin{document}
+\color{ink}
+\tagline{Технический отчёт \enspace / \enspace Сохранность ответов}
+\heading{Результаты 12 запросов к моделям}
+Четырём провайдерам предложили назвать по 30 соединений в трёх темах и записать для каждого изомерический SMILES. В архиве есть финальный текст 11 ответов. Строгий разбор принял восемь массивов по 30 записей.
+
+\vspace{5pt}
+\databox{240}{записей в исходных метриках}\hfill
+\databox{72}{полные записи, извлечённые дополнительно}\hfill
+\databox{1}{запрос без сохранённого финального текста}
+\vspace{6pt}
+
+\sectiontitle{Какие ответы прошли строгий разбор}
+\begin{tabularx}{\linewidth}{@{}lYYY@{}}
+\toprule
+\rowcolor{pale}\textsf{Провайдер} & \textsf{Пенициллины} & \textsf{Пряности} & \textsf{Пенообразователи} \\
+\midrule
+Kimi    & 30 & 30 & 30 \\
+Gemini  & 30 & 30 & 30 \\
+OpenAI  & Ошибка JSON & 30 & 30 \\
+Qwen    & Ошибка оболочки & Нет финального текста & Обрыв массива \\
+\bottomrule
+\end{tabularx}\par\vspace{2pt}
+Число в таблице обозначает размер принятого массива. Для первичной оценки сборщик требовал целый JSON или целый JSON внутри одной парной ограды Markdown.
+
+\sectiontitle{Что сохранилось в трёх отклонённых текстах}
+\textbf{Qwen, пенициллины.} Лишняя закрывающая ограда Markdown после массива помешала разбору. Внутри были 29 законченных объектов. Поле SMILES у последнего, \textit{Bacitracin Zinc}, содержит 40\,917 символов и не проходит проверку RDKit. Само название относится к цинковой форме бацитрацина, полипептидного антибиотика вне темы пенициллинов. \href{https://pubchem.ncbi.nlm.nih.gov/compound/70687193}{PubChem CID 70687193.}
+
+\textbf{Qwen, пенообразователи.} Извлечены 14 полных объектов. Ответ оборвался внутри строки SMILES пятнадцатого, \textit{Dimethicone Copolyol}. Этот фрагмент исключён. \textbf{OpenAI, пенициллины.} После удаления одного символа обратного апострофа вне строковых значений доступны 29 полных объектов.
+
+Для извлечённых объектов сохраняются исходная позиция, границы фрагмента и его SHA-256. Исправление внешнего синтаксиса оставляет значения полей модели дословными. Все 72 записи учитываются отдельно от исходных 240. Для запроса Qwen о пряностях восстановить строки из архива нельзя.
+
+\newpage
+\tagline{Технический отчёт \enspace / \enspace Проверка структуры}
+\heading{Как проверяли структуры}
+Сначала RDKit разбирал SMILES и проверял валентности и другие свойства молекулярного графа. Затем полный стандартный InChIKey сравнивался с эталоном, найденным по названию. Для пенициллинов отдельно проверялось наличие пенамового ядра. \href{https://www.rdkit.org/docs/RDKit_Book.html}{Документация RDKit.}
+
+\sectiontitle{Результаты первичной сверки}
+\begin{tabularx}{\linewidth}{@{}Yrrr@{}}
+\toprule
+\rowcolor{pale}\textsf{Тема} & \textsf{Валидные / все} & \textsf{Сверено} & \textsf{Точно совпало} \\
+\midrule
+Пенициллины & 56 / 60 & 35 & 0 \\
+Вещества пряностей & 89 / 90 & 41 & 16 \\
+Пенообразователи & 82 / 90 & 24 & 16 \\
+\midrule
+\textbf{Всего} & \textbf{227 / 240} & \textbf{100} & \textbf{32} \\
+\bottomrule
+\end{tabularx}\par\vspace{2pt}
+В графу «Сверено» вошли валидные структуры, для названий которых имелся эталон при исходном подсчёте. Их 100. Остальные 140 записей включают 13 невалидных и 127 валидных без сопоставленного эталона.
+
+\sectiontitle{Три проверки на конкретных примерах}
+\textbf{Название.} Для поиска в словаре применяются Unicode NFKC, приведение регистра и унификация разделителей. Обозначения оптического вращения (+) и (−) сохраняются раздельно. Словарь синонимов связывает \textit{Benzylpenicillin} и \textit{Penicillin G} с одной карточкой. Для солей и стереоформ требуется подходящая запись.
+
+\textbf{Молекулярный граф.} В ответах о пенициллинах все 56 валидных структур Kimi и Gemini содержали заданное ядро (30 и 26 соответственно). Среди 35 доступных первичных сравнений полный ключ не совпал ни разу. Так, для \textit{Penicillin G} у Kimi и эталона совпал первый блок ключа \texttt{JGSARLDLIJGVTE}, но в SMILES модели отсутствовали указания стереохимии. \href{https://pubchem.ncbi.nlm.nih.gov/compound/5904}{PubChem CID 5904.}
+
+\textbf{Полный ключ.} Первые 14 символов кодируют связность основной структуры. Сравнение полного ключа учитывает также дополнительные слои, в том числе стереохимию и изотопы, и индикатор протонирования. У Kimi полный ключ совпал с эталоном, например, для пиперина и додецилсульфата натрия. \href{https://www.inchi-trust.org/technical-faq/}{InChI Trust, технический справочник.}
+
+\sectiontitle{Как получены 30 эталонных пенициллинов}
+Для всех 30 названий Gemini подобраны опубликованные структуры. При расширенной сверке у 12 записей совпал первый блок ключа и разошлись дополнительные слои, у 14 различалась связность, а четыре не прошли проверку RDKit. Для этих 30 строк итоговые SMILES взяты из справочника. Исходные строки, статус сравнения, CID и источник позволяют независимо проверить каждую замену. По названиям удалось собрать 30 пенициллинов. Доля точных структур модели в этой подборке равна 0/30.
+\end{document}

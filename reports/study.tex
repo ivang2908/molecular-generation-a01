@@ -1,0 +1,136 @@
+% !TeX program = xelatex
+\documentclass[12pt,a4paper]{article}
+\usepackage[a4paper,left=22mm,right=22mm,top=21mm,bottom=19mm,headheight=14pt,headsep=6mm,footskip=11mm]{geometry}
+\usepackage{fontspec}
+\defaultfontfeatures{Ligatures=TeX}
+\setmainfont{LibertinusSerif}[Extension=.otf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic,BoldItalicFont=*-BoldItalic]
+\setsansfont{LibertinusSans}[Extension=.otf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic]
+\setmonofont{LibertinusMono-Regular.otf}[Scale=0.9]
+\usepackage{polyglossia}
+\setdefaultlanguage{russian}
+\setotherlanguage{english}
+\usepackage{xcolor,booktabs,tabularx,array,ragged2e,fancyhdr,tikz}
+\usepackage[unicode,colorlinks=true]{hyperref}
+\definecolor{ink}{HTML}{1E3039}
+\definecolor{accent}{HTML}{126866}
+\definecolor{muted}{HTML}{455D61}
+\definecolor{linecol}{HTML}{A9BFBE}
+\hypersetup{linkcolor=accent,urlcolor=accent,pdftitle={Насколько точно языковые модели записывают молекулы?},
+ pdfsubject={Проверка названий и SMILES на трёх химических темах},pdfauthor={}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{muted}Генерация молекул языковыми моделями}
+\fancyhead[R]{\small\sffamily\color{muted}Исследование A01}
+\fancyfoot[R]{\small\sffamily\color{muted}\thepage}
+\renewcommand{\headrulewidth}{0.25pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}
+\setlength{\tabcolsep}{4pt}
+\setlength{\emergencystretch}{1.2em}
+\renewcommand{\arraystretch}{1.16}
+\newcommand{\heading}[1]{\par\addvspace{8pt}{\sffamily\bfseries\color{accent}\fontsize{15}{18}\selectfont #1\par}\nobreak}
+\newcommand{\pagetitle}[1]{{\sffamily\bfseries\color{ink}\fontsize{24}{27}\selectfont #1\par}\vspace{2pt}}
+\newcommand{\captionline}[1]{\par\addvspace{5pt}{\small\sffamily\bfseries\color{muted}#1\par}\nobreak}
+\newcommand{\rulecaption}[1]{{\small\color{muted}#1\par}}
+\newcommand{\refn}[1]{\textsuperscript{\color{accent}#1}}
+\newcommand{\chemform}[2]{C\textsubscript{#1}H\textsubscript{#2}O}
+\newcommand{\molring}[2]{%
+  \begin{tikzpicture}[x=8.6mm,y=8.6mm,baseline=0pt,line width=.7pt,
+      every node/.style={font=\small\sffamily,inner sep=1.5pt}]
+    \draw (90:1) -- (30:1) -- (-30:1) -- (-90:1) -- (-150:1) -- (150:1) -- cycle;
+    \draw (0,0) circle (.56);
+    \draw (90:1) -- (90:1.41) node[above]{OH};
+    #1 #2
+  \end{tikzpicture}}
+\begin{document}
+\color{ink}
+\pagetitle{Насколько точно языковые модели\\записывают молекулы?}
+{\large Проверка названий и SMILES на примере пенициллинов,\\веществ пряностей и промышленных пенообразователей\par}
+\vspace{5pt}
+\textbf{Из 240 записей RDKit прочитал 227.} В 100 валидных строках название удалось сопоставить с эталоном и сравнить ключи структуры. Только в 32 строках ключ совпал полностью. После удаления повторов осталось 24 различных соединения с подтверждённой парой «название и структура».
+
+\heading{Условия эксперимента}
+Через ProxyAPI четырём моделям отправили по одному запросу на каждую из трёх тем. Требовалось назвать 30 известных индивидуальных веществ и дать для каждого изомерический SMILES с учётом стереохимии и противоионов. Во всех 12 запросах температура равнялась 1,0. Для пенициллинов допускались пролекарства, для пряностей — вещества, определяющие вкус, аромат, жгучесть или окраску, для пенообразователей — индивидуальные поверхностно-активные вещества (ПАВ).
+
+Восемь ответов удалось целиком разобрать как списки по 30 записей. У Qwen 3.5 9B два ответа содержали некорректный JSON, а по пряностям не было текста ответа. У GPT-4.1 mini не удалось целиком разобрать список пенициллинов. В техническом приложении отдельно рассмотрены 72 полные записи из повреждённых ответов и одна оборванная запись. Все сравнения ниже используют восемь целиком разобранных списков.
+
+\captionline{Таблица 1. Результаты всех полностью разобранных ответов}
+\begin{tabularx}{\linewidth}{@{}l >{\RaggedRight\arraybackslash}X r r r r@{}}
+\toprule
+\textbf{Модель} & \textbf{Тема} & \textbf{Валидны} & \textbf{Различны} & \textbf{$D$} & \textbf{Совпали / сверены}\\
+\midrule
+Kimi K2.5 & Пенициллины & 30 & 30 & 0,472 & 0/13\\
+Gemini 3.1 Flash-Lite & Пенициллины & 26 & 25 & 0,522 & 0/22\\
+\addlinespace[2pt]
+Kimi K2.5 & Пряности & 30 & 29 & 0,875 & 11/14\\
+GPT-4.1 mini & Пряности & 30 & 29 & 0,902 & 1/15\\
+Gemini 3.1 Flash-Lite & Пряности & 29 & 28 & 0,878 & 4/12\\
+\addlinespace[2pt]
+Kimi K2.5 & ПАВ & 30 & 28 & 0,738 & 9/9\\
+GPT-4.1 mini & ПАВ & 28 & 24 & 0,630 & 3/9\\
+Gemini 3.1 Flash-Lite & ПАВ & 24 & 24 & 0,704 & 4/6\\
+\bottomrule
+\end{tabularx}
+\rulecaption{Каждая строка таблицы описывает 30 позиций одного ответа. «Различны» — число различных канонических изомерических SMILES среди валидных. $D$ — среднее попарное расстояние между такими структурами. Последний столбец сравнивает предложенную структуру с эталоном для названия.}
+
+\newpage
+\pagetitle{Что различалось между ответами}
+\heading{1. Как получить больше разных структур?}
+В списке пенициллинов Kimi все 30 валидных структур различны, однако среднее расстояние между ними самое низкое ($D=0{,}472$). У GPT-4.1 mini в теме пряностей 29 разных структур среди 30 валидных, а расстояние самое высокое ($D=0{,}902$). Поэтому в новом запросе полезно задать квоты по химическим подгруппам, например по терпенам и фенольным соединениям пряностей. После генерации стоит измерить и долю уникальных структур, и $D$. Влияние температуры можно оценить в отдельном опыте с повторами при каждом значении.
+
+\textit{Как считали $D$.} Для каждой пары различных канонических структур из одного ответа вычисляли $1-T$, где $T$ — сходство Танимото битовых отпечатков Morgan радиуса 2 (2048 бит, с учётом хиральности). Затем усредняли расстояния по всем парам. Чем выше $D$, тем меньше сходство по этим признакам.\refn{1}
+
+\heading{2. Как повысить корректность?}
+Сначала проверяли SMILES в RDKit, затем искали английское название или его известный синоним в панели из 106 эталонных соединений. Для 100 строк удалось сравнить стандартные InChIKey. Среди них в 50 различался первый блок, в 18 совпадал только первый блок и в 32 совпал полный ключ.\refn{2} Практический шаг — указывать требуемую стереоформу и соль в запросе, затем сверять полный ключ. Для оставшихся 127 валидных строк нужно отдельно найти эталон.
+
+\heading{3. Чем различались результаты моделей?}
+Для трёх моделей есть общие данные по пряностям и ПАВ. На этих темах Kimi дала больше полных совпадений при сопоставимом числе распознанных названий у Kimi и GPT-4.1 mini. Для Gemini знаменатель меньше. По каждому сочетанию модели и темы получен один список.
+
+\begin{tabularx}{\linewidth}{@{}>{\RaggedRight\arraybackslash}X r r r@{}}
+\toprule
+\textbf{Модель} & \textbf{Валидны / получены} & \textbf{Сверены / валидны} & \textbf{Совпали / сверены}\\
+\midrule
+Kimi K2.5 & 60/60 & 23/60 & 20/23 (87\%)\\
+GPT-4.1 mini & 58/60 & 24/58 & 4/24 (17\%)\\
+Gemini 3.1 Flash-Lite & 53/60 & 18/53 & 8/18 (44\%)\\
+\bottomrule
+\end{tabularx}
+
+\heading{4. Какие темы оказались проще?}
+Чтобы во всех темах участвовали одни модели, возьмём Kimi и Gemini. Полный ключ совпал у 13 из 15 сверенных ПАВ, у 15 из 26 веществ пряностей и у 0 из 35 пенициллинов. Наибольшая доля совпадений у ПАВ, где охват справочником самый низкий (15 из 54 валидных). Ранг описывает результаты проверки доступных названий. При учёте всех восьми ответов по темам получаем соответственно 16/24, 16/41 и 0/35.
+
+\newpage
+\pagetitle{Одна формула, разные молекулы}
+\heading{5. Как обнаружить галлюцинацию?}
+Три модели назвали карвакрол в списках веществ пряностей. RDKit прочитал все три SMILES. У Kimi полный ключ совпал с карточкой PubChem CID 10364. Структура Gemini имеет ту же формулу \chemform{10}{14}, но иное расположение заместителей на ароматическом кольце. У GPT-4.1 mini отличается уже молекулярная формула.\refn{3}
+
+\begin{center}
+\begin{tabular}{@{}c@{\hspace{12mm}}c@{}}
+\molring{\draw (30:1) -- (30:1.4) node[right]{CH\textsubscript{3}};}
+        {\draw (-150:1) -- (-150:1.4) node[left]{(CH\textsubscript{3})\textsubscript{2}CH};} &
+\molring{\draw (30:1) -- (30:1.4) node[right]{CH(CH\textsubscript{3})\textsubscript{2}};}
+        {\draw (-90:1) -- (-90:1.4) node[below]{CH\textsubscript{3}};}\\[3pt]
+{\small\sffamily Карвакрол по PubChem и Kimi} & {\small\sffamily Структура из ответа Gemini}
+\end{tabular}
+\end{center}
+\begin{tabularx}{\linewidth}{@{}X l l l@{}}
+\toprule
+\textbf{Источник} & \textbf{Формула} & \textbf{Первый блок InChIKey} & \textbf{Полный ключ}\\
+\midrule
+PubChem / Kimi & \chemform{10}{14} & \texttt{RECUKUPTGUEGMW} & совпал\\
+Gemini & \chemform{10}{14} & \texttt{DSTPUJAJSXTJHM} & различается\\
+GPT-4.1 mini & \chemform{8}{10} & \texttt{KUFFULVDNCHOFZ} & различается\\
+\bottomrule
+\end{tabularx}
+
+Другой пример — проверка химического класса. Во всех 56 валидных SMILES из темы пенициллинов обнаружен характерный бициклический фрагмент, однако среди 35 сверенных названий нет ни одного полного совпадения. Для конкретного вещества важны и заместители, и стереохимия. Название вне панели сохраняет статус «требует проверки».
+
+\heading{Как читать итоговый набор}
+Из 32 исходных строк с полным совпадением получены \textbf{24 разные структуры} — 13 веществ пряностей и 11 ПАВ. По пенициллинам точных совпадений в основном опыте не было. Отдельная кураторская таблица содержит 90 соединений, по 30 на тему. В ней использованы расширенный справочник и эталонные структуры. Происхождение каждой записи важно учитывать, если по этой таблице оценивается качество генерации.
+
+\captionline{Источники и инструменты}
+{\small
+1. RDKit. Чтение SMILES и молекулярные отпечатки.
+\href{https://www.rdkit.org/docs/GettingStartedInPython.html}{Документация RDKit}.\\
+2. Heller S.\,R. et al. InChI, the IUPAC International Chemical Identifier. \textit{Journal of Cheminformatics}, 2015, 7:23. \href{https://doi.org/10.1186/s13321-015-0068-4}{doi:10.1186/s13321-015-0068-4}.\\
+3. PubChem. \href{https://pubchem.ncbi.nlm.nih.gov/compound/10364}{Carvacrol, CID 10364}.
+Структурный ключ также приведён в \href{https://webbook.nist.gov/cgi/cbook.cgi?Name=Carvacrol}{NIST Chemistry WebBook}.}
+\end{document}
