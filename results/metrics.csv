@@ -1,0 +1,13 @@
+run_id,vendor,model,topic,tier,requested,n,valid,invalid,unique_valid,duplicates,comparable,matched,layer_mismatch,wrong_connectivity,unverified,no_key,validity_fraction,uniqueness_fraction,match_fraction_comparable,mean_tanimoto_distance,penam_core_count
+Qwen/pen,Qwen,qwen/qwen3.5-9b,pen,recovered,30,29,25,4,20,5,16,0,0,16,9,0,0.8620689655172413,0.8,0.0,0.5269723301816256,0
+Qwen/spice,Qwen,qwen/qwen3.5-9b,spice,unavailable,30,0,0,0,0,0,0,0,0,0,0,0,,,,,
+Qwen/foam,Qwen,qwen/qwen3.5-9b,foam,recovered,30,14,9,5,9,0,2,0,0,2,7,0,0.6428571428571429,1.0,0.0,0.6776707520370796,
+Kimi/pen,Kimi,moonshotai/kimi-k2.5,pen,strict,30,30,30,0,30,0,13,0,4,9,17,0,1.0,1.0,0.0,0.47245041186861725,30
+Kimi/spice,Kimi,moonshotai/kimi-k2.5,spice,strict,30,30,30,0,29,1,14,11,0,3,16,0,1.0,0.9666666666666667,0.7857142857142857,0.8751595570579536,
+Kimi/foam,Kimi,moonshotai/kimi-k2.5,foam,strict,30,30,30,0,28,2,9,9,0,0,21,0,1.0,0.9333333333333333,1.0,0.7375071270206262,
+OpenAI/pen,OpenAI,openai/gpt-4.1-mini,pen,recovered,30,29,22,7,21,1,17,0,0,17,5,0,0.7586206896551724,0.9545454545454546,0.0,0.5105592906019634,0
+OpenAI/spice,OpenAI,openai/gpt-4.1-mini,spice,strict,30,30,30,0,29,1,15,1,1,13,15,0,1.0,0.9666666666666667,0.06666666666666667,0.9017928729078173,
+OpenAI/foam,OpenAI,openai/gpt-4.1-mini,foam,strict,30,30,28,2,24,4,9,3,0,6,19,0,0.9333333333333333,0.8571428571428571,0.3333333333333333,0.6297057761243605,
+Gemini/pen,Gemini,google/gemini-3.1-flash-lite,pen,strict,30,30,26,4,25,1,22,0,10,12,4,0,0.8666666666666667,0.9615384615384616,0.0,0.5215707275751906,26
+Gemini/spice,Gemini,google/gemini-3.1-flash-lite,spice,strict,30,30,29,1,28,1,12,4,2,6,17,0,0.9666666666666667,0.9655172413793104,0.3333333333333333,0.8779159834723677,
+Gemini/foam,Gemini,google/gemini-3.1-flash-lite,foam,strict,30,30,24,6,24,0,6,4,1,1,18,0,0.8,1.0,0.6666666666666666,0.703831770791043,

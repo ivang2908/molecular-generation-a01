@@ -1,0 +1,5 @@
+tier,runs,requested,n,valid,invalid,comparable,matched,layer_mismatch,wrong_connectivity,unverified,no_key,sum_unique_within_runs,sum_duplicates_within_runs,unique_canonical_across_runs,validity_fraction,match_fraction_comparable
+recovered,3,90,72,56,16,35,0,0,35,21,0,50,6,50,0.7777777777777778,0.0
+unavailable,1,30,0,0,0,0,0,0,0,0,0,0,0,0,,
+strict,8,240,240,227,13,100,32,18,50,127,0,217,10,198,0.9458333333333333,0.32
+all_tiers,12,360,312,283,29,135,32,18,85,148,0,267,16,248,0.907051282051282,0.23703703703703705
