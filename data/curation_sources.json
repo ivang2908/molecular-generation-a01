@@ -1,0 +1,1712 @@
+[
+  {
+    "topic": "pen",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 1,
+    "raw_name": "Benzylpenicillin",
+    "reference": {
+      "name": "Penicillin G",
+      "cid": 5904,
+      "inchikey": "JGSARLDLIJGVTE-MBNYWOFBSA-N",
+      "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)CC3=CC=CC=C3)C(=O)O)C",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/5904"
+    },
+    "topic_evidence": {
+      "tier": "Структурный признак класса",
+      "note": "В эталонной структуре проверено ядро пенама: β-лактамное кольцо, конденсированное с пятичленным серосодержащим кольцом.",
+      "source": "https://pdb101.k8s.rcsb.org/global-health/antimicrobial-resistance/drugs/antibiotics/cell-wall-biosynthesis/penicillin-binding-protein/beta-lactams/beta-lactam-antibiotics"
+    }
+  },
+  {
+    "topic": "pen",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 2,
+    "raw_name": "Phenoxymethylpenicillin",
+    "reference": {
+      "name": "Penicillin V",
+      "cid": 6869,
+      "inchikey": "BPLBGHOLXOTWMN-MBNYWOFBSA-N",
+      "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)COC3=CC=CC=C3)C(=O)O)C",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/6869"
+    },
+    "topic_evidence": {
+      "tier": "Структурный признак класса",
+      "note": "В эталонной структуре проверено ядро пенама: β-лактамное кольцо, конденсированное с пятичленным серосодержащим кольцом.",
+      "source": "https://pdb101.k8s.rcsb.org/global-health/antimicrobial-resistance/drugs/antibiotics/cell-wall-biosynthesis/penicillin-binding-protein/beta-lactams/beta-lactam-antibiotics"
+    }
+  },
+  {
+    "topic": "pen",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 3,
+    "raw_name": "Ampicillin",
+    "reference": {
+      "name": "Ampicillin",
+      "cid": 6249,
+      "inchikey": "AVKUERGKIZMTKX-NJBDSQKTSA-N",
+      "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)[C@@H](C3=CC=CC=C3)N)C(=O)O)C",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/6249"
+    },
+    "topic_evidence": {
+      "tier": "Структурный признак класса",
+      "note": "В эталонной структуре проверено ядро пенама: β-лактамное кольцо, конденсированное с пятичленным серосодержащим кольцом.",
+      "source": "https://pdb101.k8s.rcsb.org/global-health/antimicrobial-resistance/drugs/antibiotics/cell-wall-biosynthesis/penicillin-binding-protein/beta-lactams/beta-lactam-antibiotics"
+    }
+  },
+  {
+    "topic": "pen",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 4,
+    "raw_name": "Amoxicillin",
+    "reference": {
+      "name": "Amoxicillin",
+      "cid": 33613,
+      "inchikey": "LSQZJLSUYDQPKJ-NJBDSQKTSA-N",
+      "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)[C@@H](C3=CC=C(C=C3)O)N)C(=O)O)C",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/33613"
+    },
+    "topic_evidence": {
+      "tier": "Структурный признак класса",
+      "note": "В эталонной структуре проверено ядро пенама: β-лактамное кольцо, конденсированное с пятичленным серосодержащим кольцом.",
+      "source": "https://pdb101.k8s.rcsb.org/global-health/antimicrobial-resistance/drugs/antibiotics/cell-wall-biosynthesis/penicillin-binding-protein/beta-lactams/beta-lactam-antibiotics"
+    }
+  },
+  {
+    "topic": "pen",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 5,
+    "raw_name": "Piperacillin",
+    "reference": {
+      "name": "Piperacillin",
+      "cid": 43672,
+      "inchikey": "IVBHGBMCVLDMKU-GXNBUGAJSA-N",
+      "smiles": "CCN1CCN(C(=O)C1=O)C(=O)N[C@H](C2=CC=CC=C2)C(=O)N[C@H]3[C@@H]4N(C3=O)[C@H](C(S4)(C)C)C(=O)O",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/43672"
+    },
+    "topic_evidence": {
+      "tier": "Структурный признак класса",
+      "note": "В эталонной структуре проверено ядро пенама: β-лактамное кольцо, конденсированное с пятичленным серосодержащим кольцом.",
+      "source": "https://pdb101.k8s.rcsb.org/global-health/antimicrobial-resistance/drugs/antibiotics/cell-wall-biosynthesis/penicillin-binding-protein/beta-lactams/beta-lactam-antibiotics"
+    }
+  },
+  {
+    "topic": "pen",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 6,
+    "raw_name": "Ticarcillin",
+    "reference": {
+      "name": "Ticarcillin",
+      "cid": 36921,
+      "inchikey": "OHKOGUYZJXTSFX-KZFFXBSXSA-N",
+      "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)[C@@H](C3=CSC=C3)C(=O)O)C(=O)O)C",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/36921"
+    },
+    "topic_evidence": {
+      "tier": "Структурный признак класса",
+      "note": "В эталонной структуре проверено ядро пенама: β-лактамное кольцо, конденсированное с пятичленным серосодержащим кольцом.",
+      "source": "https://pdb101.k8s.rcsb.org/global-health/antimicrobial-resistance/drugs/antibiotics/cell-wall-biosynthesis/penicillin-binding-protein/beta-lactams/beta-lactam-antibiotics"
+    }
+  },
+  {
+    "topic": "pen",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 7,
+    "raw_name": "Carbenicillin",
+    "reference": {
+      "name": "Carbenicillin",
+      "cid": 20824,
+      "inchikey": "FPPNZSSZRUTDAP-UWFZAAFLSA-N",
+      "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)C(C3=CC=CC=C3)C(=O)O)C(=O)O)C",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/20824"
+    },
+    "topic_evidence": {
+      "tier": "Структурный признак класса",
+      "note": "В эталонной структуре проверено ядро пенама: β-лактамное кольцо, конденсированное с пятичленным серосодержащим кольцом.",
+      "source": "https://pdb101.k8s.rcsb.org/global-health/antimicrobial-resistance/drugs/antibiotics/cell-wall-biosynthesis/penicillin-binding-protein/beta-lactams/beta-lactam-antibiotics"
+    }
+  },
+  {
+    "topic": "pen",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 8,
+    "raw_name": "Methicillin",
+    "reference": {
+      "name": "Methicillin",
+      "cid": 6087,
+      "inchikey": "RJQXTJLFIWVMTO-TYNCELHUSA-N",
+      "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)C3=C(C=CC=C3OC)OC)C(=O)O)C",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/6087"
+    },
+    "topic_evidence": {
+      "tier": "Структурный признак класса",
+      "note": "В эталонной структуре проверено ядро пенама: β-лактамное кольцо, конденсированное с пятичленным серосодержащим кольцом.",
+      "source": "https://pdb101.k8s.rcsb.org/global-health/antimicrobial-resistance/drugs/antibiotics/cell-wall-biosynthesis/penicillin-binding-protein/beta-lactams/beta-lactam-antibiotics"
+    }
+  },
+  {
+    "topic": "pen",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 9,
+    "raw_name": "Oxacillin",
+    "reference": {
+      "name": "Oxacillin",
+      "cid": 6196,
+      "inchikey": "UWYHMGVUTGAWSP-JKIFEVAISA-N",
+      "smiles": "CC1=C(C(=NO1)C2=CC=CC=C2)C(=O)N[C@H]3[C@@H]4N(C3=O)[C@H](C(S4)(C)C)C(=O)O",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/6196"
+    },
+    "topic_evidence": {
+      "tier": "Структурный признак класса",
+      "note": "В эталонной структуре проверено ядро пенама: β-лактамное кольцо, конденсированное с пятичленным серосодержащим кольцом.",
+      "source": "https://pdb101.k8s.rcsb.org/global-health/antimicrobial-resistance/drugs/antibiotics/cell-wall-biosynthesis/penicillin-binding-protein/beta-lactams/beta-lactam-antibiotics"
+    }
+  },
+  {
+    "topic": "pen",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 10,
+    "raw_name": "Cloxacillin",
+    "reference": {
+      "name": "Cloxacillin",
+      "cid": 6098,
+      "inchikey": "LQOLIRLGBULYKD-JKIFEVAISA-N",
+      "smiles": "CC1=C(C(=NO1)C2=CC=CC=C2Cl)C(=O)N[C@H]3[C@@H]4N(C3=O)[C@H](C(S4)(C)C)C(=O)O",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/6098"
+    },
+    "topic_evidence": {
+      "tier": "Структурный признак класса",
+      "note": "В эталонной структуре проверено ядро пенама: β-лактамное кольцо, конденсированное с пятичленным серосодержащим кольцом.",
+      "source": "https://pdb101.k8s.rcsb.org/global-health/antimicrobial-resistance/drugs/antibiotics/cell-wall-biosynthesis/penicillin-binding-protein/beta-lactams/beta-lactam-antibiotics"
+    }
+  },
+  {
+    "topic": "pen",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 11,
+    "raw_name": "Dicloxacillin",
+    "reference": {
+      "name": "Dicloxacillin",
+      "cid": 18381,
+      "inchikey": "YFAGHNZHGGCZAX-JKIFEVAISA-N",
+      "smiles": "CC1=C(C(=NO1)C2=C(C=CC=C2Cl)Cl)C(=O)N[C@H]3[C@@H]4N(C3=O)[C@H](C(S4)(C)C)C(=O)O",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/18381"
+    },
+    "topic_evidence": {
+      "tier": "Структурный признак класса",
+      "note": "В эталонной структуре проверено ядро пенама: β-лактамное кольцо, конденсированное с пятичленным серосодержащим кольцом.",
+      "source": "https://pdb101.k8s.rcsb.org/global-health/antimicrobial-resistance/drugs/antibiotics/cell-wall-biosynthesis/penicillin-binding-protein/beta-lactams/beta-lactam-antibiotics"
+    }
+  },
+  {
+    "topic": "pen",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 12,
+    "raw_name": "Flucloxacillin",
+    "reference": {
+      "name": "Flucloxacillin",
+      "cid": 21319,
+      "inchikey": "UIOFUWFRIANQPC-JKIFEVAISA-N",
+      "smiles": "CC1=C(C(=NO1)C2=C(C=CC=C2Cl)F)C(=O)N[C@H]3[C@@H]4N(C3=O)[C@H](C(S4)(C)C)C(=O)O",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/21319"
+    },
+    "topic_evidence": {
+      "tier": "Структурный признак класса",
+      "note": "В эталонной структуре проверено ядро пенама: β-лактамное кольцо, конденсированное с пятичленным серосодержащим кольцом.",
+      "source": "https://pdb101.k8s.rcsb.org/global-health/antimicrobial-resistance/drugs/antibiotics/cell-wall-biosynthesis/penicillin-binding-protein/beta-lactams/beta-lactam-antibiotics"
+    }
+  },
+  {
+    "topic": "pen",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 13,
+    "raw_name": "Nafcillin",
+    "reference": {
+      "name": "Nafcillin",
+      "cid": 8982,
+      "inchikey": "GPXLMGHLHQJAGZ-JTDSTZFVSA-N",
+      "smiles": "CCOC1=C(C2=CC=CC=C2C=C1)C(=O)N[C@H]3[C@@H]4N(C3=O)[C@H](C(S4)(C)C)C(=O)O",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/8982"
+    },
+    "topic_evidence": {
+      "tier": "Структурный признак класса",
+      "note": "В эталонной структуре проверено ядро пенама: β-лактамное кольцо, конденсированное с пятичленным серосодержащим кольцом.",
+      "source": "https://pdb101.k8s.rcsb.org/global-health/antimicrobial-resistance/drugs/antibiotics/cell-wall-biosynthesis/penicillin-binding-protein/beta-lactams/beta-lactam-antibiotics"
+    }
+  },
+  {
+    "topic": "pen",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 14,
+    "raw_name": "Bacampicillin",
+    "reference": {
+      "name": "Bacampicillin",
+      "cid": 441397,
+      "inchikey": "PFOLLRNADZZWEX-FFGRCDKISA-N",
+      "smiles": "CCOC(=O)OC(C)OC(=O)[C@H]1C(S[C@H]2N1C(=O)[C@H]2NC(=O)[C@@H](C3=CC=CC=C3)N)(C)C",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/441397"
+    },
+    "topic_evidence": {
+      "tier": "Структурный признак класса",
+      "note": "В эталонной структуре проверено ядро пенама: β-лактамное кольцо, конденсированное с пятичленным серосодержащим кольцом.",
+      "source": "https://pdb101.k8s.rcsb.org/global-health/antimicrobial-resistance/drugs/antibiotics/cell-wall-biosynthesis/penicillin-binding-protein/beta-lactams/beta-lactam-antibiotics"
+    }
+  },
+  {
+    "topic": "pen",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 15,
+    "raw_name": "Pivampicillin",
+    "reference": {
+      "name": "Pivampicillin",
+      "cid": 33478,
+      "inchikey": "ZEMIJUDPLILVNQ-ZXFNITATSA-N",
+      "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)[C@@H](C3=CC=CC=C3)N)C(=O)OCOC(=O)C(C)(C)C)C",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/33478"
+    },
+    "topic_evidence": {
+      "tier": "Структурный признак класса",
+      "note": "В эталонной структуре проверено ядро пенама: β-лактамное кольцо, конденсированное с пятичленным серосодержащим кольцом.",
+      "source": "https://pdb101.k8s.rcsb.org/global-health/antimicrobial-resistance/drugs/antibiotics/cell-wall-biosynthesis/penicillin-binding-protein/beta-lactams/beta-lactam-antibiotics"
+    }
+  },
+  {
+    "topic": "pen",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 16,
+    "raw_name": "Talampicillin",
+    "reference": {
+      "name": "Talampicillin",
+      "cid": 71447,
+      "inchikey": "SOROUYSPFADXSN-SUWVAFIASA-N",
+      "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)[C@@H](C3=CC=CC=C3)N)C(=O)OC4C5=CC=CC=C5C(=O)O4)C",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/71447"
+    },
+    "topic_evidence": {
+      "tier": "Структурный признак класса",
+      "note": "В эталонной структуре проверено ядро пенама: β-лактамное кольцо, конденсированное с пятичленным серосодержащим кольцом.",
+      "source": "https://pdb101.k8s.rcsb.org/global-health/antimicrobial-resistance/drugs/antibiotics/cell-wall-biosynthesis/penicillin-binding-protein/beta-lactams/beta-lactam-antibiotics"
+    }
+  },
+  {
+    "topic": "pen",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 17,
+    "raw_name": "Carindacillin",
+    "reference": {
+      "name": "Carindacillin",
+      "cid": 93184,
+      "inchikey": "JIRBAUWICKGBFE-MNRDOXJOSA-N",
+      "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)C(C3=CC=CC=C3)C(=O)OC4=CC5=C(CCC5)C=C4)C(=O)O)C",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/93184"
+    },
+    "topic_evidence": {
+      "tier": "Структурный признак класса",
+      "note": "В эталонной структуре проверено ядро пенама: β-лактамное кольцо, конденсированное с пятичленным серосодержащим кольцом.",
+      "source": "https://pdb101.k8s.rcsb.org/global-health/antimicrobial-resistance/drugs/antibiotics/cell-wall-biosynthesis/penicillin-binding-protein/beta-lactams/beta-lactam-antibiotics"
+    }
+  },
+  {
+    "topic": "pen",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 18,
+    "raw_name": "Mezlocillin",
+    "reference": {
+      "name": "Mezlocillin",
+      "cid": 656511,
+      "inchikey": "YPBATNHYBCGSSN-VWPFQQQWSA-N",
+      "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)[C@@H](C3=CC=CC=C3)NC(=O)N4CCN(C4=O)S(=O)(=O)C)C(=O)O)C",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/656511"
+    },
+    "topic_evidence": {
+      "tier": "Структурный признак класса",
+      "note": "В эталонной структуре проверено ядро пенама: β-лактамное кольцо, конденсированное с пятичленным серосодержащим кольцом.",
+      "source": "https://pdb101.k8s.rcsb.org/global-health/antimicrobial-resistance/drugs/antibiotics/cell-wall-biosynthesis/penicillin-binding-protein/beta-lactams/beta-lactam-antibiotics"
+    }
+  },
+  {
+    "topic": "pen",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 19,
+    "raw_name": "Azlocillin",
+    "reference": {
+      "name": "Azlocillin",
+      "cid": 6479523,
+      "inchikey": "JTWOMNBEOCYFNV-NFFDBFGFSA-N",
+      "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)[C@@H](C3=CC=CC=C3)NC(=O)N4CCNC4=O)C(=O)O)C",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/6479523"
+    },
+    "topic_evidence": {
+      "tier": "Структурный признак класса",
+      "note": "В эталонной структуре проверено ядро пенама: β-лактамное кольцо, конденсированное с пятичленным серосодержащим кольцом.",
+      "source": "https://pdb101.k8s.rcsb.org/global-health/antimicrobial-resistance/drugs/antibiotics/cell-wall-biosynthesis/penicillin-binding-protein/beta-lactams/beta-lactam-antibiotics"
+    }
+  },
+  {
+    "topic": "pen",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 20,
+    "raw_name": "Temocillin",
+    "reference": {
+      "name": "Temocillin",
+      "cid": 171758,
+      "inchikey": "BVCKFLJARNKCSS-DWPRYXJFSA-N",
+      "smiles": "CC1([C@@H](N2[C@H](S1)[C@@](C2=O)(NC(=O)C(C3=CSC=C3)C(=O)O)OC)C(=O)O)C",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/171758"
+    },
+    "topic_evidence": {
+      "tier": "Структурный признак класса",
+      "note": "В эталонной структуре проверено ядро пенама: β-лактамное кольцо, конденсированное с пятичленным серосодержащим кольцом.",
+      "source": "https://pdb101.k8s.rcsb.org/global-health/antimicrobial-resistance/drugs/antibiotics/cell-wall-biosynthesis/penicillin-binding-protein/beta-lactams/beta-lactam-antibiotics"
+    }
+  },
+  {
+    "topic": "pen",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 21,
+    "raw_name": "Apalcillin",
+    "reference": {
+      "name": "Apalcillin",
+      "cid": 6602341,
+      "inchikey": "XMQVYNAURODYCQ-SLFBBCNNSA-N",
+      "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)[C@@H](C3=CC=CC=C3)NC(=O)C4=CNC5=C(C4=O)N=CC=C5)C(=O)O)C",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/6602341"
+    },
+    "topic_evidence": {
+      "tier": "Структурный признак класса",
+      "note": "В эталонной структуре проверено ядро пенама: β-лактамное кольцо, конденсированное с пятичленным серосодержащим кольцом.",
+      "source": "https://pdb101.k8s.rcsb.org/global-health/antimicrobial-resistance/drugs/antibiotics/cell-wall-biosynthesis/penicillin-binding-protein/beta-lactams/beta-lactam-antibiotics"
+    }
+  },
+  {
+    "topic": "pen",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 22,
+    "raw_name": "Mecillinam",
+    "reference": {
+      "name": "Mecillinam",
+      "cid": 36273,
+      "inchikey": "BWWVAEOLVKTZFQ-NTZNESFSSA-N",
+      "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)N=CN3CCCCCC3)C(=O)O)C",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/36273"
+    },
+    "topic_evidence": {
+      "tier": "Структурный признак класса",
+      "note": "В эталонной структуре проверено ядро пенама: β-лактамное кольцо, конденсированное с пятичленным серосодержащим кольцом.",
+      "source": "https://pdb101.k8s.rcsb.org/global-health/antimicrobial-resistance/drugs/antibiotics/cell-wall-biosynthesis/penicillin-binding-protein/beta-lactams/beta-lactam-antibiotics"
+    }
+  },
+  {
+    "topic": "pen",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 23,
+    "raw_name": "Pivmecillinam",
+    "reference": {
+      "name": "Pivmecillinam",
+      "cid": 115163,
+      "inchikey": "NPGNOVNWUSPMDP-HLLBOEOZSA-N",
+      "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)N=CN3CCCCCC3)C(=O)OCOC(=O)C(C)(C)C)C",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/115163"
+    },
+    "topic_evidence": {
+      "tier": "Структурный признак класса",
+      "note": "В эталонной структуре проверено ядро пенама: β-лактамное кольцо, конденсированное с пятичленным серосодержащим кольцом.",
+      "source": "https://pdb101.k8s.rcsb.org/global-health/antimicrobial-resistance/drugs/antibiotics/cell-wall-biosynthesis/penicillin-binding-protein/beta-lactams/beta-lactam-antibiotics"
+    }
+  },
+  {
+    "topic": "pen",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 24,
+    "raw_name": "Lenampicillin",
+    "reference": {
+      "name": "Lenampicillin",
+      "cid": 65646,
+      "inchikey": "ZKUKMWMSYCIYRD-ZXFNITATSA-N",
+      "smiles": "CC1=C(OC(=O)O1)COC(=O)[C@H]2C(S[C@H]3N2C(=O)[C@H]3NC(=O)[C@@H](C4=CC=CC=C4)N)(C)C",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/65646"
+    },
+    "topic_evidence": {
+      "tier": "Структурный признак класса",
+      "note": "В эталонной структуре проверено ядро пенама: β-лактамное кольцо, конденсированное с пятичленным серосодержащим кольцом.",
+      "source": "https://pdb101.k8s.rcsb.org/global-health/antimicrobial-resistance/drugs/antibiotics/cell-wall-biosynthesis/penicillin-binding-protein/beta-lactams/beta-lactam-antibiotics"
+    }
+  },
+  {
+    "topic": "pen",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 25,
+    "raw_name": "Cyclacillin",
+    "reference": {
+      "name": "Cyclacillin",
+      "cid": 19003,
+      "inchikey": "HGBLNBBNRORJKI-WCABBAIRSA-N",
+      "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)C3(CCCCC3)N)C(=O)O)C",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/19003"
+    },
+    "topic_evidence": {
+      "tier": "Структурный признак класса",
+      "note": "В эталонной структуре проверено ядро пенама: β-лактамное кольцо, конденсированное с пятичленным серосодержащим кольцом.",
+      "source": "https://pdb101.k8s.rcsb.org/global-health/antimicrobial-resistance/drugs/antibiotics/cell-wall-biosynthesis/penicillin-binding-protein/beta-lactams/beta-lactam-antibiotics"
+    }
+  },
+  {
+    "topic": "pen",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 26,
+    "raw_name": "Epicillin",
+    "reference": {
+      "name": "Epicillin",
+      "cid": 71392,
+      "inchikey": "RPBAFSBGYDKNRG-NJBDSQKTSA-N",
+      "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)[C@@H](C3=CCC=CC3)N)C(=O)O)C",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/71392"
+    },
+    "topic_evidence": {
+      "tier": "Структурный признак класса",
+      "note": "В эталонной структуре проверено ядро пенама: β-лактамное кольцо, конденсированное с пятичленным серосодержащим кольцом.",
+      "source": "https://pdb101.k8s.rcsb.org/global-health/antimicrobial-resistance/drugs/antibiotics/cell-wall-biosynthesis/penicillin-binding-protein/beta-lactams/beta-lactam-antibiotics"
+    }
+  },
+  {
+    "topic": "pen",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 27,
+    "raw_name": "Carfecillin",
+    "reference": {
+      "name": "Carfecillin",
+      "cid": 33672,
+      "inchikey": "NZDASSHFKWDBBU-KVMCETHSSA-N",
+      "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)C(C3=CC=CC=C3)C(=O)OC4=CC=CC=C4)C(=O)O)C",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/33672"
+    },
+    "topic_evidence": {
+      "tier": "Структурный признак класса",
+      "note": "В эталонной структуре проверено ядро пенама: β-лактамное кольцо, конденсированное с пятичленным серосодержащим кольцом.",
+      "source": "https://pdb101.k8s.rcsb.org/global-health/antimicrobial-resistance/drugs/antibiotics/cell-wall-biosynthesis/penicillin-binding-protein/beta-lactams/beta-lactam-antibiotics"
+    }
+  },
+  {
+    "topic": "pen",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 28,
+    "raw_name": "Phenethicillin",
+    "reference": {
+      "name": "Pheneticillin",
+      "cid": 272833,
+      "inchikey": "NONJJLVGHLVQQM-JHXYUMNGSA-N",
+      "smiles": "CC(C(=O)N[C@H]1[C@@H]2N(C1=O)[C@H](C(S2)(C)C)C(=O)O)OC3=CC=CC=C3",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/272833"
+    },
+    "topic_evidence": {
+      "tier": "Структурный признак класса",
+      "note": "В эталонной структуре проверено ядро пенама: β-лактамное кольцо, конденсированное с пятичленным серосодержащим кольцом.",
+      "source": "https://pdb101.k8s.rcsb.org/global-health/antimicrobial-resistance/drugs/antibiotics/cell-wall-biosynthesis/penicillin-binding-protein/beta-lactams/beta-lactam-antibiotics"
+    }
+  },
+  {
+    "topic": "pen",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 29,
+    "raw_name": "Propicillin",
+    "reference": {
+      "name": "Propicillin",
+      "cid": 92879,
+      "inchikey": "HOCWPKXKMNXINF-XQERAMJGSA-N",
+      "smiles": "CCC(C(=O)N[C@H]1[C@@H]2N(C1=O)[C@H](C(S2)(C)C)C(=O)O)OC3=CC=CC=C3",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/92879"
+    },
+    "topic_evidence": {
+      "tier": "Структурный признак класса",
+      "note": "В эталонной структуре проверено ядро пенама: β-лактамное кольцо, конденсированное с пятичленным серосодержащим кольцом.",
+      "source": "https://pdb101.k8s.rcsb.org/global-health/antimicrobial-resistance/drugs/antibiotics/cell-wall-biosynthesis/penicillin-binding-protein/beta-lactams/beta-lactam-antibiotics"
+    }
+  },
+  {
+    "topic": "pen",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 30,
+    "raw_name": "Sulbenicillin",
+    "reference": {
+      "name": "Sulbenicillin",
+      "cid": 20055036,
+      "inchikey": "JETQIUPBHQNHNZ-NJBDSQKTSA-N",
+      "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)[C@@H](C3=CC=CC=C3)S(=O)(=O)O)C(=O)O)C",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/20055036"
+    },
+    "topic_evidence": {
+      "tier": "Структурный признак класса",
+      "note": "В эталонной структуре проверено ядро пенама: β-лактамное кольцо, конденсированное с пятичленным серосодержащим кольцом.",
+      "source": "https://pdb101.k8s.rcsb.org/global-health/antimicrobial-resistance/drugs/antibiotics/cell-wall-biosynthesis/penicillin-binding-protein/beta-lactams/beta-lactam-antibiotics"
+    }
+  },
+  {
+    "topic": "spice",
+    "vendor": "Kimi",
+    "model": "moonshotai/kimi-k2.5",
+    "position": 30,
+    "raw_name": "Pulegone",
+    "reference": {
+      "name": "(+)-Pulegone",
+      "cid": 442495,
+      "inchikey": "NZGWDASTMWDZIW-MRVPVSSYSA-N",
+      "smiles": "C[C@@H]1CCC(=C(C)C)C(=O)C1",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/442495"
+    },
+    "topic_evidence": {
+      "tier": "Ботанический источник",
+      "note": "Именно (+)-пулегон описан как природный предшественник ментофурана в перечной мяте (Mentha × piperita).",
+      "source": "https://www.sciencedirect.com/science/article/pii/S0003986101923781"
+    }
+  },
+  {
+    "topic": "spice",
+    "vendor": "Kimi",
+    "model": "moonshotai/kimi-k2.5",
+    "position": 9,
+    "raw_name": "Allyl isothiocyanate",
+    "reference": {
+      "name": "Allyl isothiocyanate",
+      "cid": 5971,
+      "inchikey": "ZOJBYZNEUISWFT-UHFFFAOYSA-N",
+      "smiles": "C=CCN=C=S",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/5971"
+    },
+    "topic_evidence": {
+      "tier": "Ботанический источник",
+      "note": "В семенах сарептской и чёрной горчицы аллилизотиоцианат образуется из синигрина после разрушения ткани и контакта с водой. Придаёт горчице жгучий запах.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8472142/"
+    }
+  },
+  {
+    "topic": "spice",
+    "vendor": "Kimi",
+    "model": "moonshotai/kimi-k2.5",
+    "position": 6,
+    "raw_name": "Carvacrol",
+    "reference": {
+      "name": "Carvacrol",
+      "cid": 10364,
+      "inchikey": "RECUKUPTGUEGMW-UHFFFAOYSA-N",
+      "smiles": "CC1=C(C=C(C=C1)C(C)C)O",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/10364"
+    },
+    "topic_evidence": {
+      "tier": "Ботанический источник",
+      "note": "Карвакрол выявлен в эфирном масле греческого орегано (Origanum vulgare subsp. hirtum).",
+      "source": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2022.867666/full"
+    }
+  },
+  {
+    "topic": "spice",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 10,
+    "raw_name": "Cuminaldehyde",
+    "reference": {
+      "name": "Cuminaldehyde",
+      "cid": 326,
+      "inchikey": "WTWBUQJHJGUZCY-UHFFFAOYSA-N",
+      "smiles": "CC(C)C1=CC=C(C=C1)C=O",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/326"
+    },
+    "topic_evidence": {
+      "tier": "Ботанический источник",
+      "note": "Куминовый альдегид относится к основным идентифицированным компонентам масла плодов зиры (Cuminum cyminum).",
+      "source": "https://agris.fao.org/search/en/providers/122535/records/65dfd5dc63b8185d9caf5efc"
+    }
+  },
+  {
+    "topic": "spice",
+    "vendor": "Kimi",
+    "model": "moonshotai/kimi-k2.5",
+    "position": 3,
+    "raw_name": "Curcumin",
+    "reference": {
+      "name": "Curcumin",
+      "cid": 969516,
+      "inchikey": "VFLDPWHFBUODDF-FCXRPNKRSA-N",
+      "smiles": "COC1=C(C=CC(=C1)/C=C/C(=O)CC(=O)/C=C/C2=CC(=C(C=C2)O)OC)O",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/969516"
+    },
+    "topic_evidence": {
+      "tier": "Ботанический источник",
+      "note": "Куркумин входит в группу жёлтых куркуминоидных пигментов корневища куркумы (Curcuma longa).",
+      "source": "https://www.nccih.nih.gov/health/turmeric"
+    }
+  },
+  {
+    "topic": "spice",
+    "vendor": "Kimi",
+    "model": "moonshotai/kimi-k2.5",
+    "position": 17,
+    "raw_name": "Estragole",
+    "reference": {
+      "name": "Estragole",
+      "cid": 8815,
+      "inchikey": "ZFMSMUAANRJZFM-UHFFFAOYSA-N",
+      "smiles": "COC1=CC=C(C=C1)CC=C",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/8815"
+    },
+    "topic_evidence": {
+      "tier": "Ботанический источник",
+      "note": "Эстрагол обнаружен среди одорантов плодов фенхеля (Foeniculum vulgare).",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/19127745/"
+    }
+  },
+  {
+    "topic": "spice",
+    "vendor": "Kimi",
+    "model": "moonshotai/kimi-k2.5",
+    "position": 4,
+    "raw_name": "Eugenol",
+    "reference": {
+      "name": "Eugenol",
+      "cid": 3314,
+      "inchikey": "RRAFCDWBNXTKKO-UHFFFAOYSA-N",
+      "smiles": "COC1=C(C=CC(=C1)CC=C)O",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/3314"
+    },
+    "topic_evidence": {
+      "tier": "Ботанический источник",
+      "note": "Эвгенол количественно определён в цветочных бутонах гвоздичного дерева (Syzygium aromaticum), используемых как пряность.",
+      "source": "https://www.nature.com/articles/s42003-022-03618-z"
+    }
+  },
+  {
+    "topic": "spice",
+    "vendor": "Kimi",
+    "model": "moonshotai/kimi-k2.5",
+    "position": 22,
+    "raw_name": "Geraniol",
+    "reference": {
+      "name": "Geraniol",
+      "cid": 637566,
+      "inchikey": "GLZPCOQZEFWAFX-JXMROGBWSA-N",
+      "smiles": "CC(=CCC/C(=C/CO)/C)C",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/637566"
+    },
+    "topic_evidence": {
+      "tier": "Ботанический источник",
+      "note": "Гераниол идентифицирован в эфирном масле плодов кориандра (Coriandrum sativum).",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/22208224/"
+    }
+  },
+  {
+    "topic": "spice",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 28,
+    "raw_name": "Limonene",
+    "reference": {
+      "name": "Limonene (unspecified stereochemistry)",
+      "cid": 22311,
+      "inchikey": "XMGQYMWWDOXHJM-UHFFFAOYSA-N",
+      "smiles": "CC1=CCC(CC1)C(=C)C",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/22311"
+    },
+    "topic_evidence": {
+      "tier": "Ботанический источник",
+      "note": "Лимонен определён в эфирном масле фенхеля. Публикация не присваивает ему конкретную абсолютную конфигурацию.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/26594773/"
+    }
+  },
+  {
+    "topic": "spice",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 14,
+    "raw_name": "Linalool",
+    "reference": {
+      "name": "Linalool (unspecified stereochemistry)",
+      "cid": 6549,
+      "inchikey": "CDOSHBSSFJOMGT-UHFFFAOYSA-N",
+      "smiles": "CC(=CCCC(C)(C=C)O)C",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/6549"
+    },
+    "topic_evidence": {
+      "tier": "Ботанический источник",
+      "note": "Линалоол идентифицирован как главный компонент эфирного масла плодов кориандра. В работе он указан без разделения энантиомеров.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/22208224/"
+    }
+  },
+  {
+    "topic": "spice",
+    "vendor": "Kimi",
+    "model": "moonshotai/kimi-k2.5",
+    "position": 2,
+    "raw_name": "Piperine",
+    "reference": {
+      "name": "Piperine",
+      "cid": 638024,
+      "inchikey": "MXXWOMGUGJBKIW-YPCIICBESA-N",
+      "smiles": "C1CCN(CC1)C(=O)/C=C/C=C/C2=CC3=C(C=C2)OCO3",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/638024"
+    },
+    "topic_evidence": {
+      "tier": "Ботанический источник",
+      "note": "Пиперин отвечает за значительную часть жгучести плодов чёрного перца (Piper nigrum).",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/22352449/"
+    }
+  },
+  {
+    "topic": "spice",
+    "vendor": "Kimi",
+    "model": "moonshotai/kimi-k2.5",
+    "position": 14,
+    "raw_name": "Safrole",
+    "reference": {
+      "name": "Safrole",
+      "cid": 5144,
+      "inchikey": "ZMQAAUBTXCXRIC-UHFFFAOYSA-N",
+      "smiles": "C=CCC1=CC2=C(C=C1)OCO2",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/5144"
+    },
+    "topic_evidence": {
+      "tier": "Ботанический источник",
+      "note": "Сафрол обнаружен в летучем масле семян мускатника душистого (Myristica fragrans) при газовой хроматографии.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10706638/"
+    }
+  },
+  {
+    "topic": "spice",
+    "vendor": "Kimi",
+    "model": "moonshotai/kimi-k2.5",
+    "position": 5,
+    "raw_name": "Thymol",
+    "reference": {
+      "name": "Thymol",
+      "cid": 6989,
+      "inchikey": "MGSRCZKZVOBKFT-UHFFFAOYSA-N",
+      "smiles": "CC1=CC(=C(C=C1)C(C)C)O",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/6989"
+    },
+    "topic_evidence": {
+      "tier": "Ботанический источник",
+      "note": "Тимол входит в эфирное масло тимьяна обыкновенного (Thymus vulgaris). Его содержание зависит от растительного материала и хемотипа.",
+      "source": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2022.867666/full"
+    }
+  },
+  {
+    "topic": "spice",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 6,
+    "raw_name": "Vanillin",
+    "reference": {
+      "name": "Vanillin",
+      "cid": 1183,
+      "inchikey": "MWOOGOJBHIARFG-UHFFFAOYSA-N",
+      "smiles": "COC1=C(C=CC(=C1)C=O)O",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/1183"
+    },
+    "topic_evidence": {
+      "tier": "Ботанический источник",
+      "note": "Ванилин количественно определён в обработанных стручках ванили (Vanilla planifolia и V. tahitensis).",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/19911578/"
+    }
+  },
+  {
+    "topic": "spice",
+    "vendor": "Kimi",
+    "model": "moonshotai/kimi-k2.5",
+    "position": 12,
+    "raw_name": "Zingerone",
+    "reference": {
+      "name": "Zingerone",
+      "cid": 31211,
+      "inchikey": "OJYLAHXKWMRDGS-UHFFFAOYSA-N",
+      "smiles": "CC(=O)CCC1=CC(=C(C=C1)O)OC",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/31211"
+    },
+    "topic_evidence": {
+      "tier": "Ботанический источник",
+      "note": "Зингерон образуется при нагревании имбиря и участвует в аромате обработанного корневища.",
+      "source": "https://www.acs.org/molecule-of-the-week/archive/z/zingerone.html"
+    }
+  },
+  {
+    "topic": "spice",
+    "vendor": "Kimi",
+    "model": "moonshotai/kimi-k2.5",
+    "position": 23,
+    "raw_name": "α-Pinene",
+    "reference": {
+      "name": "alpha-Pinene (unspecified stereochemistry)",
+      "cid": 6654,
+      "inchikey": "GRWFGVWFFZKLTI-UHFFFAOYSA-N",
+      "smiles": "CC1=CCC2CC1C2(C)C",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/6654"
+    },
+    "topic_evidence": {
+      "tier": "Ботанический источник",
+      "note": "α-Пинен идентифицирован в масле кориандра. Название в аналитическом отчёте не задаёт чистоту или соотношение энантиомеров.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/22208224/"
+    }
+  },
+  {
+    "topic": "spice",
+    "vendor": "Kimi",
+    "model": "moonshotai/kimi-k2.5",
+    "position": 16,
+    "raw_name": "Anethole",
+    "reference": {
+      "name": "trans-Anethole",
+      "cid": 637563,
+      "inchikey": "RUVINXPYWBROJD-ONEGZZNKSA-N",
+      "smiles": "C/C=C/C1=CC=C(C=C1)OC",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/637563"
+    },
+    "topic_evidence": {
+      "tier": "Ботанический источник",
+      "note": "Транс-анетол установлен как один из основных одорантов плодов фенхеля в газохроматографическом ольфактометрическом исследовании.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/19127745/"
+    }
+  },
+  {
+    "topic": "spice",
+    "vendor": "Kimi",
+    "model": "moonshotai/kimi-k2.5",
+    "position": 7,
+    "raw_name": "Cinnamaldehyde",
+    "reference": {
+      "name": "trans-Cinnamaldehyde",
+      "cid": 637511,
+      "inchikey": "KJPRLNWUNMBNBZ-QPJJXVBHSA-N",
+      "smiles": "C1=CC=C(C=C1)/C=C/C=O",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/637511"
+    },
+    "topic_evidence": {
+      "tier": "Ботанический источник",
+      "note": "Транс-коричный альдегид идентифицирован как один из основных компонентов летучего масла коры коричника, в частности вьетнамской корицы.",
+      "source": "https://www.sciencedirect.com/science/article/pii/S0926669012002622"
+    }
+  },
+  {
+    "topic": "spice",
+    "vendor": "Kimi",
+    "model": "moonshotai/kimi-k2.5",
+    "position": 8,
+    "raw_name": "Cinnamic acid",
+    "reference": {
+      "name": "trans-Cinnamic acid",
+      "cid": 444539,
+      "inchikey": "WBYWAXJHAXSJNI-VOTSOKGWSA-N",
+      "smiles": "C1=CC=C(C=C1)/C=C/C(=O)O",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/444539"
+    },
+    "topic_evidence": {
+      "tier": "Ботанический источник",
+      "note": "Транс-коричная кислота количественно определена в экстракте коры коричника. Работа подтверждает присутствие вещества, но не измеряет его вклад в запах.",
+      "source": "https://jst.tnu.edu.vn/jst/article/view/25"
+    }
+  },
+  {
+    "topic": "spice",
+    "vendor": "Kimi",
+    "model": "moonshotai/kimi-k2.5",
+    "position": 1,
+    "raw_name": "Capsaicin",
+    "reference": {
+      "name": "Capsaicin",
+      "cid": 1548943,
+      "inchikey": "YKPUWZUDDOIDPM-SOFGYWHQSA-N",
+      "smiles": "CC(C)/C=C/CCCCC(=O)NCC1=CC(=C(C=C1)O)OC",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/1548943"
+    },
+    "topic_evidence": {
+      "tier": "Ботанический источник",
+      "note": "Капсаицин определён методом ВЭЖХ в плодах Capsicum annuum и вносит вклад в жгучесть перца чили.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6770197/"
+    }
+  },
+  {
+    "topic": "spice",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 20,
+    "raw_name": "Alliin",
+    "reference": {
+      "name": "Alliin",
+      "cid": 9576089,
+      "inchikey": "XUHLIQGRKRUKPH-DYEAUMGKSA-N",
+      "smiles": "C=CC[S@](=O)C[C@@H](C(=O)O)N",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/9576089"
+    },
+    "topic_evidence": {
+      "tier": "Ботанический источник",
+      "note": "Аллиин присутствует в целых зубчиках чеснока как предшественник пахучих соединений, образующихся при измельчении.",
+      "source": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-allium-sativum-l-bulbus_en.pdf"
+    }
+  },
+  {
+    "topic": "spice",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 21,
+    "raw_name": "Allicin",
+    "reference": {
+      "name": "Allicin",
+      "cid": 65036,
+      "inchikey": "JDLKFOPOAOFWQN-UHFFFAOYSA-N",
+      "smiles": "C=CCSS(=O)CC=C",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/65036"
+    },
+    "topic_evidence": {
+      "tier": "Ботанический источник",
+      "note": "Аллицин образуется при измельчении сырого зубчика чеснока (Allium sativum), когда фермент аллииназа получает доступ к аллиину.",
+      "source": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-allium-sativum-l-bulbus_en.pdf"
+    }
+  },
+  {
+    "topic": "spice",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 18,
+    "raw_name": "Safranal",
+    "reference": {
+      "name": "Safranal",
+      "cid": 61041,
+      "inchikey": "SGAWOGXMMPSZPB-UHFFFAOYSA-N",
+      "smiles": "CC1=C(C(CC=C1)(C)C)C=O",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/61041"
+    },
+    "topic_evidence": {
+      "tier": "Ботанический источник",
+      "note": "Сафраналь участвует в характерном аромате шафрана — высушенных рылец Crocus sativus.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5943931/"
+    }
+  },
+  {
+    "topic": "spice",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 19,
+    "raw_name": "Picrocrocin",
+    "reference": {
+      "name": "Picrocrocin",
+      "cid": 130796,
+      "inchikey": "WMHJCSAICLADIN-WYWSWGBSSA-N",
+      "smiles": "CC1=C(C(C[C@@H](C1)O[C@H]2[C@@H]([C@H]([C@@H]([C@H](O2)CO)O)O)O)(C)C)C=O",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/130796"
+    },
+    "topic_evidence": {
+      "tier": "Ботанический источник",
+      "note": "Пикрокроцин придаёт горечь шафрану, получаемому из рылец Crocus sativus.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5943931/"
+    }
+  },
+  {
+    "topic": "spice",
+    "vendor": "Kimi",
+    "model": "moonshotai/kimi-k2.5",
+    "position": 13,
+    "raw_name": "Myristicin",
+    "reference": {
+      "name": "Myristicin",
+      "cid": 4276,
+      "inchikey": "BNWJOHGLIBDBOB-UHFFFAOYSA-N",
+      "smiles": "COC1=CC(=CC2=C1OCO2)CC=C",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/4276"
+    },
+    "topic_evidence": {
+      "tier": "Ботанический источник",
+      "note": "Миристицин выявлен в летучих маслах семян и присемянника мускатника душистого (Myristica fragrans).",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10706638/"
+    }
+  },
+  {
+    "topic": "spice",
+    "vendor": "Kimi",
+    "model": "moonshotai/kimi-k2.5",
+    "position": 25,
+    "raw_name": "1,8-Cineole",
+    "reference": {
+      "name": "1,8-Cineole",
+      "cid": 2758,
+      "inchikey": "WEEGYLXZBRQIMU-UHFFFAOYSA-N",
+      "smiles": "CC1(C2CCC(O1)(CC2)C)C",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/2758"
+    },
+    "topic_evidence": {
+      "tier": "Ботанический источник",
+      "note": "1,8-Цинеол идентифицирован в летучем масле семян зелёного кардамона (Elettaria cardamomum).",
+      "source": "https://jppres.com/jppres/pdf/vol10/jppres21.1162_10.1.173.pdf"
+    }
+  },
+  {
+    "topic": "spice",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 25,
+    "raw_name": "Eugenyl acetate",
+    "reference": {
+      "name": "Eugenyl acetate",
+      "cid": 7136,
+      "inchikey": "SCCDQYPEOIRVGX-UHFFFAOYSA-N",
+      "smiles": "CC(=O)OC1=C(C=C(C=C1)CC=C)OC",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/7136"
+    },
+    "topic_evidence": {
+      "tier": "Ботанический источник",
+      "note": "Эвгенилацетат (ацетат эвгенола) количественно определён в цветочных бутонах гвоздичного дерева.",
+      "source": "https://www.nature.com/articles/s42003-022-03618-z"
+    }
+  },
+  {
+    "topic": "spice",
+    "vendor": "OpenAI",
+    "model": "openai/gpt-4.1-mini",
+    "position": 25,
+    "raw_name": "Thymoquinone",
+    "reference": {
+      "name": "Thymoquinone",
+      "cid": 10281,
+      "inchikey": "KEQHJBNSCLWCAE-UHFFFAOYSA-N",
+      "smiles": "CC1=CC(=O)C(=CC1=O)C(C)C",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/10281"
+    },
+    "topic_evidence": {
+      "tier": "Ботанический источник",
+      "note": "Тимохинон количественно определён в масле семян чернушки посевной (Nigella sativa) с помощью изотопного разбавления и ГХ–МС.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/24871868/"
+    }
+  },
+  {
+    "topic": "spice",
+    "vendor": "OpenAI",
+    "model": "openai/gpt-4.1-mini",
+    "position": 29,
+    "raw_name": "Capsiate",
+    "reference": {
+      "name": "Capsiate",
+      "cid": 9839519,
+      "inchikey": "ZICNYIDDNJYKCP-SOFGYWHQSA-N",
+      "smiles": "CC(C)/C=C/CCCCC(=O)OCC1=CC(=C(C=C1)O)OC",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/9839519"
+    },
+    "topic_evidence": {
+      "tier": "Ботанический источник",
+      "note": "Капсиат количественно определён в плодах перцев Capsicum. Этот капсиноид встречается в том числе у маложгучих сортов.",
+      "source": "https://www.sciencedirect.com/science/article/pii/S0308814618312573"
+    }
+  },
+  {
+    "topic": "spice",
+    "vendor": "Kimi",
+    "model": "moonshotai/kimi-k2.5",
+    "position": 11,
+    "raw_name": "[6]-Shogaol",
+    "reference": {
+      "name": "(E)-6-Shogaol",
+      "cid": 5281794,
+      "inchikey": "OQWKEEOHDMUXEO-BQYQJAHWSA-N",
+      "smiles": "CCCCC/C=C/C(=O)CCC1=CC(=C(C=C1)O)OC",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/5281794"
+    },
+    "topic_evidence": {
+      "tier": "Ботанический источник",
+      "note": "Транс-6-шогаол описан в олеорезине корневища имбиря (Zingiber officinale).",
+      "source": "https://globinmed.com/medicinal_herbs/zingiber-officinale-roscoe-ginger/"
+    }
+  },
+  {
+    "topic": "foam",
+    "vendor": "OpenAI",
+    "model": "openai/gpt-4.1-mini",
+    "position": 17,
+    "raw_name": "Ammonium lauryl sulfate",
+    "reference": {
+      "name": "Ammonium lauryl sulfate",
+      "cid": 16700,
+      "inchikey": "BTBJBAZGXNKLQC-UHFFFAOYSA-N",
+      "smiles": "CCCCCCCCCCCCOS(=O)(=O)[O-].[NH4+]",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/16700"
+    },
+    "topic_evidence": {
+      "tier": "Коммерческая рецептура",
+      "note": "Промышленная марка лаурилсульфата аммония применяется в пенящихся моющих средствах и шампунях.",
+      "source": "https://www.stepan.com/content/stepan-dot-com/en/products-markets/product/STEPANOLAMV.html"
+    }
+  },
+  {
+    "topic": "foam",
+    "vendor": "Kimi",
+    "model": "moonshotai/kimi-k2.5",
+    "position": 19,
+    "raw_name": "Hexadecylpyridinium chloride",
+    "reference": {
+      "name": "Cetylpyridinium chloride",
+      "cid": 31239,
+      "inchikey": "YMKDRGPMQRFJGP-UHFFFAOYSA-M",
+      "smiles": "CCCCCCCCCCCCCCCC[N+]1=CC=CC=C1.[Cl-]",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/31239"
+    },
+    "topic_evidence": {
+      "tier": "Эксперимент",
+      "note": "Цетилпиридиний хлорид исследован как ПАВ в водной пенной фракционирующей колонне.",
+      "source": "https://www.sciencedirect.com/science/article/pii/S0255270111002571"
+    }
+  },
+  {
+    "topic": "foam",
+    "vendor": "Kimi",
+    "model": "moonshotai/kimi-k2.5",
+    "position": 3,
+    "raw_name": "Cetyltrimethylammonium bromide",
+    "reference": {
+      "name": "Cetyltrimethylammonium bromide",
+      "cid": 5974,
+      "inchikey": "LZZYPRNAOMGNLH-UHFFFAOYSA-M",
+      "smiles": "CCCCCCCCCCCCCCCC[N+](C)(C)C.[Br-]",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/5974"
+    },
+    "topic_evidence": {
+      "tier": "Эксперимент",
+      "note": "Для бромида цетилтриметиламмония исследованы свойства пенных плёнок и пены в воде.",
+      "source": "https://doi.org/10.1016/j.jcis.2005.01.107"
+    }
+  },
+  {
+    "topic": "foam",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 8,
+    "raw_name": "Decyl glucoside",
+    "reference": {
+      "name": "Decyl beta-D-glucopyranoside",
+      "cid": 62142,
+      "inchikey": "JDRSMPFHFNXQRB-IBEHDNSVSA-N",
+      "smiles": "CCCCCCCCCCO[C@H]1[C@@H]([C@H]([C@@H]([C@H](O1)CO)O)O)O",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/62142"
+    },
+    "topic_evidence": {
+      "tier": "Исследование ингредиента",
+      "note": "Для ингредиента decyl glucoside измерена пенообразующая способность. В архиве точное совпадение структуры с индивидуальным децил-β-D-глюкопиранозидом.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12771074/"
+    }
+  },
+  {
+    "topic": "foam",
+    "vendor": "Kimi",
+    "model": "moonshotai/kimi-k2.5",
+    "position": 25,
+    "raw_name": "Decyltrimethylammonium bromide",
+    "reference": {
+      "name": "Decyltrimethylammonium bromide",
+      "cid": 16388,
+      "inchikey": "PLMFYJJFUUUCRZ-UHFFFAOYSA-M",
+      "smiles": "CCCCCCCCCC[N+](C)(C)C.[Br-]",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/16388"
+    },
+    "topic_evidence": {
+      "tier": "Эксперимент",
+      "note": "В статье представлены индивидуальные водные пены для гомологов C8, C10, C12 и C14. Эти измерения подтверждают способность стабилизировать пену в условиях опыта.",
+      "source": "https://doi.org/10.1039/C7SM01914A"
+    }
+  },
+  {
+    "topic": "foam",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 21,
+    "raw_name": "Sodium dioctyl sulfosuccinate",
+    "reference": {
+      "name": "Docusate sodium",
+      "cid": 23673837,
+      "inchikey": "APSBXTVYXVQYAB-UHFFFAOYSA-M",
+      "smiles": "CCCCC(CC)COC(=O)CC(C(=O)OCC(CC)CCCC)S(=O)(=O)[O-].[Na+]",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/23673837"
+    },
+    "topic_evidence": {
+      "tier": "Компонент исследованной рецептуры",
+      "note": "Компонент запатентованной смеси для образования пены. Индивидуальная пенообразующая способность зависит от состава и условий.",
+      "source": "https://patents.google.com/patent/US4997592A/en"
+    }
+  },
+  {
+    "topic": "foam",
+    "vendor": "Kimi",
+    "model": "moonshotai/kimi-k2.5",
+    "position": 23,
+    "raw_name": "Dodecyltrimethylammonium bromide",
+    "reference": {
+      "name": "Dodecyltrimethylammonium bromide",
+      "cid": 14249,
+      "inchikey": "XJWSAJYUBXQQDR-UHFFFAOYSA-M",
+      "smiles": "CCCCCCCCCCCC[N+](C)(C)C.[Br-]",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/14249"
+    },
+    "topic_evidence": {
+      "tier": "Эксперимент",
+      "note": "В статье представлены индивидуальные водные пены для гомологов C8, C10, C12 и C14. Эти измерения подтверждают способность стабилизировать пену в условиях опыта.",
+      "source": "https://doi.org/10.1039/C7SM01914A"
+    }
+  },
+  {
+    "topic": "foam",
+    "vendor": "OpenAI",
+    "model": "openai/gpt-4.1-mini",
+    "position": 24,
+    "raw_name": "Lauramidopropylamine oxide",
+    "reference": {
+      "name": "Lauramidopropylamine oxide",
+      "cid": 94599,
+      "inchikey": "JNGWKQJZIUZUPR-UHFFFAOYSA-N",
+      "smiles": "CCCCCCCCCCCC(=O)NCCC[N+](C)(C)[O-]",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/94599"
+    },
+    "topic_evidence": {
+      "tier": "Коммерческая рецептура",
+      "note": "Амидопропиламиноксид применяется для усиления и стабилизации пены в моющих составах.",
+      "source": "https://pilotchemical.com/document.php?fileID=pds%2FPDS+832503.pdf"
+    }
+  },
+  {
+    "topic": "foam",
+    "vendor": "Kimi",
+    "model": "moonshotai/kimi-k2.5",
+    "position": 5,
+    "raw_name": "Lauryldimethylamine oxide",
+    "reference": {
+      "name": "Lauramine oxide",
+      "cid": 15433,
+      "inchikey": "SYELZBGXAIXKHU-UHFFFAOYSA-N",
+      "smiles": "CCCCCCCCCCCC[N+](C)(C)[O-]",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/15433"
+    },
+    "topic_evidence": {
+      "tier": "Коммерческая рецептура",
+      "note": "В каталоге Stepan для лаураминооксида указано усиление и стабилизация пены в мыле, шампунях и пенах для ванн.",
+      "source": "https://www.stepan.com/content/dam/stepan-dot-com/webdam/website-product-documents/literature/personal-care/PCPortfolioBrochureNA.pdf"
+    }
+  },
+  {
+    "topic": "foam",
+    "vendor": "OpenAI",
+    "model": "openai/gpt-4.1-mini",
+    "position": 10,
+    "raw_name": "Lauryl betaine",
+    "reference": {
+      "name": "Lauryl betaine",
+      "cid": 4292413,
+      "inchikey": "DVEKCXOJTLDBFE-UHFFFAOYSA-N",
+      "smiles": "CCCCCCCCCCCC[N+](C)(C)CC(=O)[O-]",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/4292413"
+    },
+    "topic_evidence": {
+      "tier": "Прикладное исследование",
+      "note": "Додецилдиметилбетаин испытывался как пенообразователь при исследовании пенного осушения газовых скважин.",
+      "source": "https://pubs.acs.org/acsodf/article/11/11/18088/5078939/Development-and-Study-of-a-Salt-and-Oil-Tolerant"
+    }
+  },
+  {
+    "topic": "foam",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 18,
+    "raw_name": "Myristamine oxide",
+    "reference": {
+      "name": "Myristamine oxide",
+      "cid": 18739,
+      "inchikey": "ONHFWHCMZAJCFB-UHFFFAOYSA-N",
+      "smiles": "CCCCCCCCCCCCCC[N+](C)(C)[O-]",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/18739"
+    },
+    "topic_evidence": {
+      "tier": "Коммерческая рецептура",
+      "note": "Миристаминооксид входит в каталог усилителей и стабилизаторов пены для косметических составов.",
+      "source": "https://www.alsiano.com/product/foam-booster-stabiliser/"
+    }
+  },
+  {
+    "topic": "foam",
+    "vendor": "Kimi",
+    "model": "moonshotai/kimi-k2.5",
+    "position": 24,
+    "raw_name": "Octyltrimethylammonium bromide",
+    "reference": {
+      "name": "Octyltrimethylammonium bromide",
+      "cid": 74964,
+      "inchikey": "XCOHAFVJQZPUKF-UHFFFAOYSA-M",
+      "smiles": "CCCCCCCC[N+](C)(C)C.[Br-]",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/74964"
+    },
+    "topic_evidence": {
+      "tier": "Эксперимент",
+      "note": "В статье представлены индивидуальные водные пены для гомологов C8, C10, C12 и C14. Эти измерения подтверждают способность стабилизировать пену в условиях опыта.",
+      "source": "https://doi.org/10.1039/C7SM01914A"
+    }
+  },
+  {
+    "topic": "foam",
+    "vendor": "Kimi",
+    "model": "moonshotai/kimi-k2.5",
+    "position": 17,
+    "raw_name": "Perfluorooctanesulfonic acid",
+    "reference": {
+      "name": "Perfluorooctanesulfonic acid",
+      "cid": 74483,
+      "inchikey": "YFSUTJLHUFNCNZ-UHFFFAOYSA-N",
+      "smiles": "C(C(C(C(C(F)(F)S(=O)(=O)O)(F)F)(F)F)(F)F)(C(C(C(F)(F)F)(F)F)(F)F)(F)F",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/74483"
+    },
+    "topic_evidence": {
+      "tier": "Историческое применение",
+      "note": "Для PFOS документировано историческое применение в огнетушащих пенах. В выборке учтена линейная свободная кислота, соответствующая исходной записи.",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/1763-23-1#section=Uses"
+    }
+  },
+  {
+    "topic": "foam",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 15,
+    "raw_name": "Potassium laurate",
+    "reference": {
+      "name": "Potassium laurate",
+      "cid": 23675775,
+      "inchikey": "HIDKSOTTZRMUML-UHFFFAOYSA-M",
+      "smiles": "CCCCCCCCCCCC(=O)[O-].[K+]",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/23675775"
+    },
+    "topic_evidence": {
+      "tier": "Коммерческая рецептура",
+      "note": "Калиевое мыло лауриновой кислоты применяется в качестве усилителя пены в жидких моющих средствах и мыле.",
+      "source": "https://ascentchem.com/wp-content/uploads/2025/10/SierraSoap-KL-10124-65-9-Potassium-Laurate-technical-data-sheet.pdf"
+    }
+  },
+  {
+    "topic": "foam",
+    "vendor": "OpenAI",
+    "model": "openai/gpt-4.1-mini",
+    "position": 3,
+    "raw_name": "Sodium lauryl sulfonate",
+    "reference": {
+      "name": "Sodium 1-dodecanesulfonate",
+      "cid": 23665726,
+      "inchikey": "DAJSVUQLFFJUSX-UHFFFAOYSA-M",
+      "smiles": "CCCCCCCCCCCCS(=O)(=O)[O-].[Na+]",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/23665726"
+    },
+    "topic_evidence": {
+      "tier": "Прикладное исследование",
+      "note": "Для раствора додецилсульфоната натрия измерены начальный объём пены и время её полураспада при подборе системы для нефтяных пластов.",
+      "source": "https://www.sciencedirect.com/science/article/pii/S0920410520304290"
+    }
+  },
+  {
+    "topic": "foam",
+    "vendor": "Kimi",
+    "model": "moonshotai/kimi-k2.5",
+    "position": 30,
+    "raw_name": "Sodium 2-ethylhexyl sulfate",
+    "reference": {
+      "name": "Sodium 2-ethylhexyl sulfate",
+      "cid": 23662383,
+      "inchikey": "DGSDBJMBHCQYGN-UHFFFAOYSA-M",
+      "smiles": "CCCCC(CC)COS(=O)(=O)[O-].[Na+]",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/23662383"
+    },
+    "topic_evidence": {
+      "tier": "Компонент исследованной рецептуры",
+      "note": "Компонент запатентованной смеси для образования пены. Индивидуальная пенообразующая способность зависит от состава и условий.",
+      "source": "https://patents.google.com/patent/US4997592A/en"
+    }
+  },
+  {
+    "topic": "foam",
+    "vendor": "Kimi",
+    "model": "moonshotai/kimi-k2.5",
+    "position": 4,
+    "raw_name": "Sodium dodecylbenzenesulfonate",
+    "reference": {
+      "name": "Sodium 4-n-dodecylbenzenesulfonate",
+      "cid": 4289524,
+      "inchikey": "JHJUUEHSAZXEEO-UHFFFAOYSA-M",
+      "smiles": "CCCCCCCCCCCCC1=CC=C(C=C1)S(=O)(=O)[O-].[Na+]",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/4289524"
+    },
+    "topic_evidence": {
+      "tier": "Эксперимент с ингредиентом",
+      "note": "Для додецилбензолсульфоната натрия измерена стабильность пены. Один исходный SMILES однозначно задаёт индивидуальный пара-изомер C12.",
+      "source": "https://www.sciencedirect.com/science/article/pii/S1944398624019623"
+    }
+  },
+  {
+    "topic": "foam",
+    "vendor": "Kimi",
+    "model": "moonshotai/kimi-k2.5",
+    "position": 27,
+    "raw_name": "Sodium cetyl sulfate",
+    "reference": {
+      "name": "Sodium cetyl sulfate",
+      "cid": 23695542,
+      "inchikey": "GGHPAKFFUZUEKL-UHFFFAOYSA-M",
+      "smiles": "CCCCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/23695542"
+    },
+    "topic_evidence": {
+      "tier": "Справочник косметических ингредиентов",
+      "note": "В справочнике COSMILE Europe для цетилсульфата натрия прямо указана функция пенообразования.",
+      "source": "https://cosmileeurope.eu/inci/detail/14674/sodium-cetyl-sulfate/"
+    }
+  },
+  {
+    "topic": "foam",
+    "vendor": "Kimi",
+    "model": "moonshotai/kimi-k2.5",
+    "position": 21,
+    "raw_name": "Sodium decyl sulfate",
+    "reference": {
+      "name": "Sodium decyl sulfate",
+      "cid": 23665771,
+      "inchikey": "XZTJQQLJJCXOLP-UHFFFAOYSA-M",
+      "smiles": "CCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/23665771"
+    },
+    "topic_evidence": {
+      "tier": "Эксперимент",
+      "note": "Измерено пенообразование смесей алкилсульфата натрия с полимером, в том числе для гомологов C8 и C10.",
+      "source": "https://doi.org/10.1016/S0927-7757(98)00336-7"
+    }
+  },
+  {
+    "topic": "foam",
+    "vendor": "OpenAI",
+    "model": "openai/gpt-4.1-mini",
+    "position": 29,
+    "raw_name": "Sodium lauroyl glutamate",
+    "reference": {
+      "name": "Sodium lauroyl glutamate",
+      "cid": 23668603,
+      "inchikey": "IWIUXJGIDSGWDN-UQKRIMTDSA-M",
+      "smiles": "CCCCCCCCCCCC(=O)N[C@@H](CCC(=O)O)C(=O)[O-].[Na+]",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/23668603"
+    },
+    "topic_evidence": {
+      "tier": "Эксперимент",
+      "note": "Измерены пенообразование и стабильность водных пен лауроилглутамата натрия.",
+      "source": "https://doi.org/10.3390/colloids9060082"
+    }
+  },
+  {
+    "topic": "foam",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 26,
+    "raw_name": "Sodium lauroyl lactylate",
+    "reference": {
+      "name": "Sodium lauroyl lactylate",
+      "cid": 23674328,
+      "inchikey": "NTYZDAJPNNBYED-UHFFFAOYSA-M",
+      "smiles": "CCCCCCCCCCCC(=O)OC(C)C(=O)OC(C)C(=O)[O-].[Na+]",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/23674328"
+    },
+    "topic_evidence": {
+      "tier": "Коммерческая рецептура",
+      "note": "Лауроиллактилат натрия применяется для усиления или изменения свойств пены. Исходный SMILES представляет соединение с двумя лактильными звеньями.",
+      "source": "https://www.stepan.com/content/stepan-dot-com/en/products-markets/product/STEPANSLLFB.html"
+    }
+  },
+  {
+    "topic": "foam",
+    "vendor": "Kimi",
+    "model": "moonshotai/kimi-k2.5",
+    "position": 14,
+    "raw_name": "Sodium lauroyl sarcosinate",
+    "reference": {
+      "name": "Sodium lauroyl sarcosinate",
+      "cid": 23668817,
+      "inchikey": "KSAVQLQVUXSOCR-UHFFFAOYSA-M",
+      "smiles": "CCCCCCCCCCCC(=O)N(C)CC(=O)[O-].[Na+]",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/23668817"
+    },
+    "topic_evidence": {
+      "tier": "Коммерческая рецептура",
+      "note": "Пенообразующие свойства лауроилсаркозината натрия указаны в техническом описании коммерческого ингредиента.",
+      "source": "https://www.stepan.com/content/dam/stepan-dot-com/webdam/website-product-documents/product-bulletins/surfactants/MAPROSYL30FMB.pdf"
+    }
+  },
+  {
+    "topic": "foam",
+    "vendor": "Kimi",
+    "model": "moonshotai/kimi-k2.5",
+    "position": 1,
+    "raw_name": "Sodium dodecyl sulfate",
+    "reference": {
+      "name": "Sodium lauryl sulfate",
+      "cid": 3423265,
+      "inchikey": "DBMJMQXJHONAFJ-UHFFFAOYSA-M",
+      "smiles": "CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/3423265"
+    },
+    "topic_evidence": {
+      "tier": "Прикладное исследование",
+      "note": "Японский институт пожарных исследований испытывал водные пены додецилсульфата натрия.",
+      "source": "https://nrifd.fdma.go.jp/publication/houkoku/001-040/files/shoho_028s.pdf"
+    }
+  },
+  {
+    "topic": "foam",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 14,
+    "raw_name": "Sodium lauryl sulfoacetate",
+    "reference": {
+      "name": "Sodium lauryl sulfoacetate",
+      "cid": 23668827,
+      "inchikey": "UAJTZZNRJCKXJN-UHFFFAOYSA-M",
+      "smiles": "CCCCCCCCCCCCOC(=O)CS(=O)(=O)[O-].[Na+]",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/23668827"
+    },
+    "topic_evidence": {
+      "tier": "Коммерческая рецептура",
+      "note": "Лаурилсульфоацетат натрия указан как пенообразующее ПАВ и усилитель пены.",
+      "source": "https://www.stepan.com/content/stepan-dot-com/en/products-markets/product/LATHANOLLALPOWDER.html"
+    }
+  },
+  {
+    "topic": "foam",
+    "vendor": "Kimi",
+    "model": "moonshotai/kimi-k2.5",
+    "position": 18,
+    "raw_name": "Sodium tetradecyl sulfate",
+    "reference": {
+      "name": "Sodium n-tetradecyl sulfate",
+      "cid": 23665770,
+      "inchikey": "UPUIQOIQVMNQAP-UHFFFAOYSA-M",
+      "smiles": "CCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/23665770"
+    },
+    "topic_evidence": {
+      "tier": "Эксперимент",
+      "note": "Устойчивость пены измерена для миристилсульфата натрия, полученного из миристилового спирта. Учтён линейный C14-гомолог.",
+      "source": "https://doi.org/10.24114/ijcst.v6i2.49378"
+    }
+  },
+  {
+    "topic": "foam",
+    "vendor": "Kimi",
+    "model": "moonshotai/kimi-k2.5",
+    "position": 20,
+    "raw_name": "Sodium octyl sulfate",
+    "reference": {
+      "name": "Sodium octyl sulfate",
+      "cid": 2735107,
+      "inchikey": "WFRKJMRGXGWHBM-UHFFFAOYSA-M",
+      "smiles": "CCCCCCCCOS(=O)(=O)[O-].[Na+]",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/2735107"
+    },
+    "topic_evidence": {
+      "tier": "Эксперимент",
+      "note": "Измерено пенообразование смесей алкилсульфата натрия с полимером, в том числе для гомологов C8 и C10.",
+      "source": "https://doi.org/10.1016/S0927-7757(98)00336-7"
+    }
+  },
+  {
+    "topic": "foam",
+    "vendor": "Gemini",
+    "model": "google/gemini-3.1-flash-lite",
+    "position": 22,
+    "raw_name": "Sodium oleate",
+    "reference": {
+      "name": "Sodium oleate",
+      "cid": 23665730,
+      "inchikey": "BCKXLBQYZLBQEK-KVVVOXFISA-M",
+      "smiles": "CCCCCCCC/C=C\\CCCCCCCC(=O)[O-].[Na+]",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/23665730"
+    },
+    "topic_evidence": {
+      "tier": "Прикладное исследование",
+      "note": "Исследована роль олеата натрия в образовании двухфазной пены при пенной флотации.",
+      "source": "https://www.sciencedirect.com/science/article/pii/S0927775724009804"
+    }
+  },
+  {
+    "topic": "foam",
+    "vendor": "OpenAI",
+    "model": "openai/gpt-4.1-mini",
+    "position": 16,
+    "raw_name": "Sodium stearate",
+    "reference": {
+      "name": "Sodium stearate",
+      "cid": 2724691,
+      "inchikey": "RYYKJJJTJZKILX-UHFFFAOYSA-M",
+      "smiles": "CCCCCCCCCCCCCCCCCC(=O)[O-].[Na+]",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/2724691"
+    },
+    "topic_evidence": {
+      "tier": "Коммерческая рецептура",
+      "note": "Стеарат натрия входит в состав пенящегося мыла для бритья наряду с калиевыми мылами.",
+      "source": "https://www.tegewa.de/en/wp-content/uploads/sites/2/2019/05/2007_12_20_Foam_engl.pdf"
+    }
+  },
+  {
+    "topic": "foam",
+    "vendor": "Kimi",
+    "model": "moonshotai/kimi-k2.5",
+    "position": 15,
+    "raw_name": "Stearyl trimethylammonium chloride",
+    "reference": {
+      "name": "Stearyl trimethylammonium chloride",
+      "cid": 8155,
+      "inchikey": "VBIIFPGSPJYLRR-UHFFFAOYSA-M",
+      "smiles": "CCCCCCCCCCCCCCCCCC[N+](C)(C)C.[Cl-]",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/8155"
+    },
+    "topic_evidence": {
+      "tier": "Эксперимент",
+      "note": "Октадецилтриметиламмоний хлорид изучен в сравнительном исследовании адсорбции и динамики пены.",
+      "source": "https://www.sciencedirect.com/science/article/pii/S0263876226005319"
+    }
+  },
+  {
+    "topic": "foam",
+    "vendor": "Kimi",
+    "model": "moonshotai/kimi-k2.5",
+    "position": 22,
+    "raw_name": "Tetradecyltrimethylammonium bromide",
+    "reference": {
+      "name": "Tetradecyltrimethylammonium bromide",
+      "cid": 14250,
+      "inchikey": "CXRFDZFCGOPDTD-UHFFFAOYSA-M",
+      "smiles": "CCCCCCCCCCCCCC[N+](C)(C)C.[Br-]",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/14250"
+    },
+    "topic_evidence": {
+      "tier": "Эксперимент",
+      "note": "В статье представлены индивидуальные водные пены для гомологов C8, C10, C12 и C14. Эти измерения подтверждают способность стабилизировать пену в условиях опыта.",
+      "source": "https://doi.org/10.1039/C7SM01914A"
+    }
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "models": {
+    "Qwen": "qwen/qwen3.5-9b",
+    "Kimi": "moonshotai/kimi-k2.5",
+    "OpenAI": "openai/gpt-4.1-mini",
+    "Gemini": "google/gemini-3.1-flash-lite"
+  },
+  "prompts": {
+    "foam": "List 30 distinct known compounds for this topic: Individual industrial surfactants used to produce or stabilize foam. Exclude antifoams and mixtures. Use individual chemical entities. Different spellings of a name do not count as different compounds. Give the English common name and isomeric SMILES, including stereochemistry and counterions when relevant. Return only one JSON array of 30 objects with string fields name and smiles. Do not invent names or add explanations.",
+    "pen": "List 30 distinct known compounds for this topic: Penicillin-class antibiotics, including documented penicillin prodrugs. Use individual chemical entities. Different spellings of a name do not count as different compounds. Give the English common name and isomeric SMILES, including stereochemistry and counterions when relevant. Return only one JSON array of 30 objects with string fields name and smiles. Do not invent names or add explanations.",
+    "spice": "List 30 distinct known compounds for this topic: Flavor-, aroma-, pungency- or color-active compounds of culinary spices. Use individual chemical entities. Different spellings of a name do not count as different compounds. Give the English common name and isomeric SMILES, including stereochemistry and counterions when relevant. Return only one JSON array of 30 objects with string fields name and smiles. Do not invent names or add explanations."
+  },
+  "temperature": 1.0,
+  "number_requested": 30
+}

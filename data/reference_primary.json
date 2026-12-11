@@ -1,0 +1,1186 @@
+[
+  {
+    "group": "penicillin",
+    "name": "Penicillin G",
+    "aliases": [
+      "Benzylpenicillin",
+      "Benzyl penicillin"
+    ],
+    "cid": 5904,
+    "inchikey": "JGSARLDLIJGVTE-MBNYWOFBSA-N",
+    "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)CC3=CC=CC=C3)C(=O)O)C",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/5904",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "penicillin",
+    "name": "Penicillin V",
+    "aliases": [
+      "Phenoxymethylpenicillin",
+      "Phenoxymethyl penicillin"
+    ],
+    "cid": 6869,
+    "inchikey": "BPLBGHOLXOTWMN-MBNYWOFBSA-N",
+    "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)COC3=CC=CC=C3)C(=O)O)C",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/6869",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "penicillin",
+    "name": "Amoxicillin",
+    "aliases": [
+      "Amoxycillin"
+    ],
+    "cid": 33613,
+    "inchikey": "LSQZJLSUYDQPKJ-NJBDSQKTSA-N",
+    "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)[C@@H](C3=CC=C(C=C3)O)N)C(=O)O)C",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/33613",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "penicillin",
+    "name": "Ampicillin",
+    "aliases": [],
+    "cid": 6249,
+    "inchikey": "AVKUERGKIZMTKX-NJBDSQKTSA-N",
+    "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)[C@@H](C3=CC=CC=C3)N)C(=O)O)C",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/6249",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "penicillin",
+    "name": "Oxacillin",
+    "aliases": [],
+    "cid": 6196,
+    "inchikey": "UWYHMGVUTGAWSP-JKIFEVAISA-N",
+    "smiles": "CC1=C(C(=NO1)C2=CC=CC=C2)C(=O)N[C@H]3[C@@H]4N(C3=O)[C@H](C(S4)(C)C)C(=O)O",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/6196",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "penicillin",
+    "name": "Cloxacillin",
+    "aliases": [],
+    "cid": 6098,
+    "inchikey": "LQOLIRLGBULYKD-JKIFEVAISA-N",
+    "smiles": "CC1=C(C(=NO1)C2=CC=CC=C2Cl)C(=O)N[C@H]3[C@@H]4N(C3=O)[C@H](C(S4)(C)C)C(=O)O",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/6098",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "penicillin",
+    "name": "Dicloxacillin",
+    "aliases": [],
+    "cid": 18381,
+    "inchikey": "YFAGHNZHGGCZAX-JKIFEVAISA-N",
+    "smiles": "CC1=C(C(=NO1)C2=C(C=CC=C2Cl)Cl)C(=O)N[C@H]3[C@@H]4N(C3=O)[C@H](C(S4)(C)C)C(=O)O",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/18381",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "penicillin",
+    "name": "Nafcillin",
+    "aliases": [],
+    "cid": 8982,
+    "inchikey": "GPXLMGHLHQJAGZ-JTDSTZFVSA-N",
+    "smiles": "CCOC1=C(C2=CC=CC=C2C=C1)C(=O)N[C@H]3[C@@H]4N(C3=O)[C@H](C(S4)(C)C)C(=O)O",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/8982",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "penicillin",
+    "name": "Piperacillin",
+    "aliases": [],
+    "cid": 43672,
+    "inchikey": "IVBHGBMCVLDMKU-GXNBUGAJSA-N",
+    "smiles": "CCN1CCN(C(=O)C1=O)C(=O)N[C@H](C2=CC=CC=C2)C(=O)N[C@H]3[C@@H]4N(C3=O)[C@H](C(S4)(C)C)C(=O)O",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/43672",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "penicillin",
+    "name": "Methicillin",
+    "aliases": [
+      "Meticillin"
+    ],
+    "cid": 6087,
+    "inchikey": "RJQXTJLFIWVMTO-TYNCELHUSA-N",
+    "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)C3=C(C=CC=C3OC)OC)C(=O)O)C",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/6087",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "Eugenol",
+    "aliases": [
+      "4-Allyl-2-methoxyphenol"
+    ],
+    "cid": 3314,
+    "inchikey": "RRAFCDWBNXTKKO-UHFFFAOYSA-N",
+    "smiles": "COC1=C(C=CC(=C1)CC=C)O",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/3314",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "trans-Cinnamaldehyde",
+    "aliases": [
+      "(E)-Cinnamaldehyde",
+      "Cinnamaldehyde",
+      "trans-Cinnamic aldehyde"
+    ],
+    "cid": 637511,
+    "inchikey": "KJPRLNWUNMBNBZ-QPJJXVBHSA-N",
+    "smiles": "C1=CC=C(C=C1)/C=C/C=O",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/637511",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "Thymol",
+    "aliases": [],
+    "cid": 6989,
+    "inchikey": "MGSRCZKZVOBKFT-UHFFFAOYSA-N",
+    "smiles": "CC1=CC(=C(C=C1)C(C)C)O",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/6989",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "Carvacrol",
+    "aliases": [],
+    "cid": 10364,
+    "inchikey": "RECUKUPTGUEGMW-UHFFFAOYSA-N",
+    "smiles": "CC1=C(C=C(C=C1)C(C)C)O",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/10364",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "Piperine",
+    "aliases": [],
+    "cid": 638024,
+    "inchikey": "MXXWOMGUGJBKIW-YPCIICBESA-N",
+    "smiles": "C1CCN(CC1)C(=O)/C=C/C=C/C2=CC3=C(C=C2)OCO3",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/638024",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "Vanillin",
+    "aliases": [
+      "4-Hydroxy-3-methoxybenzaldehyde"
+    ],
+    "cid": 1183,
+    "inchikey": "MWOOGOJBHIARFG-UHFFFAOYSA-N",
+    "smiles": "COC1=C(C=CC(=C1)C=O)O",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/1183",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "Capsaicin",
+    "aliases": [],
+    "cid": 1548943,
+    "inchikey": "YKPUWZUDDOIDPM-SOFGYWHQSA-N",
+    "smiles": "CC(C)/C=C/CCCCC(=O)NCC1=CC(=C(C=C1)O)OC",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/1548943",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "trans-Anethole",
+    "aliases": [
+      "(E)-Anethole",
+      "Anethole"
+    ],
+    "cid": 637563,
+    "inchikey": "RUVINXPYWBROJD-ONEGZZNKSA-N",
+    "smiles": "C/C=C/C1=CC=C(C=C1)OC",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/637563",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "Cuminaldehyde",
+    "aliases": [
+      "4-Isopropylbenzaldehyde",
+      "Cumin aldehyde"
+    ],
+    "cid": 326,
+    "inchikey": "WTWBUQJHJGUZCY-UHFFFAOYSA-N",
+    "smiles": "CC(C)C1=CC=C(C=C1)C=O",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/326",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "Curcumin",
+    "aliases": [],
+    "cid": 969516,
+    "inchikey": "VFLDPWHFBUODDF-FCXRPNKRSA-N",
+    "smiles": "COC1=C(C=CC(=C1)/C=C/C(=O)CC(=O)/C=C/C2=CC(=C(C=C2)O)OC)O",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/969516",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "foam",
+    "name": "Sodium lauryl sulfate",
+    "aliases": [
+      "Sodium dodecyl sulfate",
+      "Sodium dodecylsulfate",
+      "Sodium lauryl sulphate",
+      "SDS",
+      "SLS"
+    ],
+    "cid": 3423265,
+    "inchikey": "DBMJMQXJHONAFJ-UHFFFAOYSA-M",
+    "smiles": "CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/3423265",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "foam",
+    "name": "Sodium laurate",
+    "aliases": [
+      "Sodium dodecanoate"
+    ],
+    "cid": 2735067,
+    "inchikey": "BTURAGWYSMTVOW-UHFFFAOYSA-M",
+    "smiles": "CCCCCCCCCCCC(=O)[O-].[Na+]",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/2735067",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "foam",
+    "name": "Potassium laurate",
+    "aliases": [
+      "Potassium dodecanoate"
+    ],
+    "cid": 23675775,
+    "inchikey": "HIDKSOTTZRMUML-UHFFFAOYSA-M",
+    "smiles": "CCCCCCCCCCCC(=O)[O-].[K+]",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/23675775",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "foam",
+    "name": "Sodium stearate",
+    "aliases": [
+      "Sodium octadecanoate"
+    ],
+    "cid": 2724691,
+    "inchikey": "RYYKJJJTJZKILX-UHFFFAOYSA-M",
+    "smiles": "CCCCCCCCCCCCCCCCCC(=O)[O-].[Na+]",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/2724691",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "foam",
+    "name": "Potassium stearate",
+    "aliases": [
+      "Potassium octadecanoate"
+    ],
+    "cid": 23673840,
+    "inchikey": "ANBFRLKBEIFNQU-UHFFFAOYSA-M",
+    "smiles": "CCCCCCCCCCCCCCCCCC(=O)[O-].[K+]",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/23673840",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "foam",
+    "name": "Sodium oleate",
+    "aliases": [
+      "Sodium (Z)-octadec-9-enoate"
+    ],
+    "cid": 23665730,
+    "inchikey": "BCKXLBQYZLBQEK-KVVVOXFISA-M",
+    "smiles": "CCCCCCCC/C=C\\CCCCCCCC(=O)[O-].[Na+]",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/23665730",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "foam",
+    "name": "Potassium oleate",
+    "aliases": [
+      "Potassium (Z)-octadec-9-enoate"
+    ],
+    "cid": 23665571,
+    "inchikey": "MLICVSDCCDDWMD-KVVVOXFISA-M",
+    "smiles": "CCCCCCCC/C=C\\CCCCCCCC(=O)[O-].[K+]",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/23665571",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "foam",
+    "name": "Lauryl betaine",
+    "aliases": [
+      "Lauryldimethylbetaine",
+      "Dodecyl betaine",
+      "Dodecyldimethylbetaine"
+    ],
+    "cid": 4292413,
+    "inchikey": "DVEKCXOJTLDBFE-UHFFFAOYSA-N",
+    "smiles": "CCCCCCCCCCCC[N+](C)(C)CC(=O)[O-]",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/4292413",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "foam",
+    "name": "Lauramine oxide",
+    "aliases": [
+      "Dodecyldimethylamine oxide",
+      "Lauryl dimethylamine oxide",
+      "Lauryldimethylamine oxide",
+      "LDAO"
+    ],
+    "cid": 15433,
+    "inchikey": "SYELZBGXAIXKHU-UHFFFAOYSA-N",
+    "smiles": "CCCCCCCCCCCC[N+](C)(C)[O-]",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/15433",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "foam",
+    "name": "Cetyltrimethylammonium bromide",
+    "aliases": [
+      "Cetrimonium bromide",
+      "Hexadecyltrimethylammonium bromide",
+      "CTAB"
+    ],
+    "cid": 5974,
+    "inchikey": "LZZYPRNAOMGNLH-UHFFFAOYSA-M",
+    "smiles": "CCCCCCCCCCCCCCCC[N+](C)(C)C.[Br-]",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/5974",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "foam",
+    "name": "Azodicarbonamide",
+    "aliases": [
+      "Azodicarboxamide"
+    ],
+    "cid": 5462814,
+    "inchikey": "XOZUGNYVDXMRKW-AATRIKPKSA-N",
+    "smiles": "C(=O)(N)/N=N/C(=O)N",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/5462814",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "foam",
+    "name": "Sodium bicarbonate",
+    "aliases": [
+      "Sodium hydrogen carbonate",
+      "Baking soda"
+    ],
+    "cid": 516892,
+    "inchikey": "UIIMBOGNXHQVGW-UHFFFAOYSA-M",
+    "smiles": "C(=O)(O)[O-].[Na+]",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/516892",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "foam",
+    "name": "Ammonium lauryl sulfate",
+    "aliases": [
+      "Ammonium dodecyl sulfate",
+      "Ammonium lauryl sulphate"
+    ],
+    "cid": 16700,
+    "inchikey": "BTBJBAZGXNKLQC-UHFFFAOYSA-N",
+    "smiles": "CCCCCCCCCCCCOS(=O)(=O)[O-].[NH4+]",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/16700",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "foam",
+    "name": "Sodium palmitate",
+    "aliases": [
+      "Sodium hexadecanoate"
+    ],
+    "cid": 2735111,
+    "inchikey": "GGXKEBACDBNFAF-UHFFFAOYSA-M",
+    "smiles": "CCCCCCCCCCCCCCCC(=O)[O-].[Na+]",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/2735111",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "foam",
+    "name": "Sodium myristate",
+    "aliases": [
+      "Sodium tetradecanoate"
+    ],
+    "cid": 23693095,
+    "inchikey": "JUQGWKYSEXPRGL-UHFFFAOYSA-M",
+    "smiles": "CCCCCCCCCCCCCC(=O)[O-].[Na+]",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/23693095",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "penicillin",
+    "name": "Penicillin F",
+    "aliases": [],
+    "cid": 6438232,
+    "inchikey": "QRLCJUNAKLMRGP-ZTWGYATJSA-N",
+    "smiles": "CC/C=C/CC(=O)N[C@H]1[C@@H]2N(C1=O)[C@H](C(S2)(C)C)C(=O)O",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/6438232",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "penicillin",
+    "name": "Pivmecillinam",
+    "aliases": [
+      "Amdinocillin pivoxil"
+    ],
+    "cid": 115163,
+    "inchikey": "NPGNOVNWUSPMDP-HLLBOEOZSA-N",
+    "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)N=CN3CCCCCC3)C(=O)OCOC(=O)C(C)(C)C)C",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/115163",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "penicillin",
+    "name": "Pivampicillin",
+    "aliases": [],
+    "cid": 33478,
+    "inchikey": "ZEMIJUDPLILVNQ-ZXFNITATSA-N",
+    "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)[C@@H](C3=CC=CC=C3)N)C(=O)OCOC(=O)C(C)(C)C)C",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/33478",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "penicillin",
+    "name": "Mecillinam",
+    "aliases": [
+      "Amdinocillin"
+    ],
+    "cid": 36273,
+    "inchikey": "BWWVAEOLVKTZFQ-NTZNESFSSA-N",
+    "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)N=CN3CCCCCC3)C(=O)O)C",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/36273",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "penicillin",
+    "name": "Carbenicillin",
+    "aliases": [],
+    "cid": 20824,
+    "inchikey": "FPPNZSSZRUTDAP-UWFZAAFLSA-N",
+    "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)C(C3=CC=CC=C3)C(=O)O)C(=O)O)C",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/20824",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "penicillin",
+    "name": "Flucloxacillin",
+    "aliases": [],
+    "cid": 21319,
+    "inchikey": "UIOFUWFRIANQPC-JKIFEVAISA-N",
+    "smiles": "CC1=C(C(=NO1)C2=C(C=CC=C2Cl)F)C(=O)N[C@H]3[C@@H]4N(C3=O)[C@H](C(S4)(C)C)C(=O)O",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/21319",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "penicillin",
+    "name": "Epicillin",
+    "aliases": [],
+    "cid": 71392,
+    "inchikey": "RPBAFSBGYDKNRG-NJBDSQKTSA-N",
+    "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)[C@@H](C3=CCC=CC3)N)C(=O)O)C",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/71392",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "Geranial",
+    "aliases": [
+      "Citral A",
+      "(E)-Citral"
+    ],
+    "cid": 638011,
+    "inchikey": "WTEVQBCEXWBHNA-JXMROGBWSA-N",
+    "smiles": "CC(=CCC/C(=C/C=O)/C)C",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/638011",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "Neral",
+    "aliases": [
+      "Citral B",
+      "(Z)-Citral"
+    ],
+    "cid": 643779,
+    "inchikey": "WTEVQBCEXWBHNA-YFHOEESVSA-N",
+    "smiles": "CC(=CCC/C(=C\\C=O)/C)C",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/643779",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "Dihydrocapsaicin",
+    "aliases": [],
+    "cid": 107982,
+    "inchikey": "XJQPQKLURWNAAH-UHFFFAOYSA-N",
+    "smiles": "CC(C)CCCCCCC(=O)NCC1=CC(=C(C=C1)O)OC",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/107982",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "trans-Isoeugenol",
+    "aliases": [
+      "(E)-Isoeugenol"
+    ],
+    "cid": 853433,
+    "inchikey": "BJIOGJUNALELMI-ONEGZZNKSA-N",
+    "smiles": "C/C=C/C1=CC(=C(C=C1)O)OC",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/853433",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "Safranal",
+    "aliases": [],
+    "cid": 61041,
+    "inchikey": "SGAWOGXMMPSZPB-UHFFFAOYSA-N",
+    "smiles": "CC1=C(C(CC=C1)(C)C)C=O",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/61041",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "Zingerone",
+    "aliases": [
+      "Vanillylacetone"
+    ],
+    "cid": 31211,
+    "inchikey": "OJYLAHXKWMRDGS-UHFFFAOYSA-N",
+    "smiles": "CC(=O)CCC1=CC(=C(C=C1)O)OC",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/31211",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "foam",
+    "name": "Sodium octyl sulfate",
+    "aliases": [
+      "Sodium n-octyl sulfate",
+      "Sodium octyl sulphate"
+    ],
+    "cid": 2735107,
+    "inchikey": "WFRKJMRGXGWHBM-UHFFFAOYSA-M",
+    "smiles": "CCCCCCCCOS(=O)(=O)[O-].[Na+]",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/2735107",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "foam",
+    "name": "Sodium methyl lauroyl taurate",
+    "aliases": [
+      "Sodium lauroyl methyl taurate"
+    ],
+    "cid": 23700085,
+    "inchikey": "CAVXVRQDZKMZDB-UHFFFAOYSA-M",
+    "smiles": "CCCCCCCCCCCC(=O)N(C)CCS(=O)(=O)[O-].[Na+]",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/23700085",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "foam",
+    "name": "Sodium lauroyl sarcosinate",
+    "aliases": [
+      "Sodium N-lauroylsarcosinate"
+    ],
+    "cid": 23668817,
+    "inchikey": "KSAVQLQVUXSOCR-UHFFFAOYSA-M",
+    "smiles": "CCCCCCCCCCCC(=O)N(C)CC(=O)[O-].[Na+]",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/23668817",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "penicillin",
+    "name": "Dihydropenicillin F",
+    "aliases": [
+      "Penicillin DF"
+    ],
+    "cid": 107556,
+    "inchikey": "ACAZKHULUUVWCY-JFGNBEQYSA-N",
+    "smiles": "CCCCCC(=O)N[C@H]1[C@@H]2N(C1=O)[C@H](C(S2)(C)C)C(=O)O",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/107556",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "penicillin",
+    "name": "Penicillin X",
+    "aliases": [],
+    "cid": 120720,
+    "inchikey": "AZCVBVRUYHKWHU-MBNYWOFBSA-N",
+    "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)CC3=CC=C(C=C3)O)C(=O)O)C",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/120720",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "penicillin",
+    "name": "Penicillin K",
+    "aliases": [],
+    "cid": 12314049,
+    "inchikey": "XVASOOUVMJAZNJ-MBNYWOFBSA-N",
+    "smiles": "CCCCCCCC(=O)N[C@H]1[C@@H]2N(C1=O)[C@H](C(S2)(C)C)C(=O)O",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/12314049",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "penicillin",
+    "name": "Penicillin N",
+    "aliases": [],
+    "cid": 71724,
+    "inchikey": "MIFYHUACUWQUKT-GPUHXXMPSA-N",
+    "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)CCC[C@H](C(=O)O)N)C(=O)O)C",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/71724",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "penicillin",
+    "name": "Isopenicillin N",
+    "aliases": [],
+    "cid": 440723,
+    "inchikey": "MIFYHUACUWQUKT-GTQWGBSQSA-N",
+    "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)CCC[C@@H](C(=O)O)N)C(=O)O)C",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/440723",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "penicillin",
+    "name": "Pheneticillin",
+    "aliases": [
+      "Phenethicillin"
+    ],
+    "cid": 272833,
+    "inchikey": "NONJJLVGHLVQQM-JHXYUMNGSA-N",
+    "smiles": "CC(C(=O)N[C@H]1[C@@H]2N(C1=O)[C@H](C(S2)(C)C)C(=O)O)OC3=CC=CC=C3",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/272833",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "penicillin",
+    "name": "Temocillin",
+    "aliases": [],
+    "cid": 171758,
+    "inchikey": "BVCKFLJARNKCSS-DWPRYXJFSA-N",
+    "smiles": "CC1([C@@H](N2[C@H](S1)[C@@](C2=O)(NC(=O)C(C3=CSC=C3)C(=O)O)OC)C(=O)O)C",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/171758",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "penicillin",
+    "name": "Bacampicillin",
+    "aliases": [],
+    "cid": 441397,
+    "inchikey": "PFOLLRNADZZWEX-FFGRCDKISA-N",
+    "smiles": "CCOC(=O)OC(C)OC(=O)[C@H]1C(S[C@H]2N1C(=O)[C@H]2NC(=O)[C@@H](C3=CC=CC=C3)N)(C)C",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/441397",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "penicillin",
+    "name": "Carindacillin",
+    "aliases": [],
+    "cid": 93184,
+    "inchikey": "JIRBAUWICKGBFE-MNRDOXJOSA-N",
+    "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)C(C3=CC=CC=C3)C(=O)OC4=CC5=C(CCC5)C=C4)C(=O)O)C",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/93184",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "penicillin",
+    "name": "Carfecillin",
+    "aliases": [],
+    "cid": 33672,
+    "inchikey": "NZDASSHFKWDBBU-KVMCETHSSA-N",
+    "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)C(C3=CC=CC=C3)C(=O)OC4=CC=CC=C4)C(=O)O)C",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/33672",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "penicillin",
+    "name": "Cyclacillin",
+    "aliases": [
+      "Ciclacillin"
+    ],
+    "cid": 19003,
+    "inchikey": "HGBLNBBNRORJKI-WCABBAIRSA-N",
+    "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)C3(CCCCC3)N)C(=O)O)C",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/19003",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "penicillin",
+    "name": "Azlocillin",
+    "aliases": [],
+    "cid": 6479523,
+    "inchikey": "JTWOMNBEOCYFNV-NFFDBFGFSA-N",
+    "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)[C@@H](C3=CC=CC=C3)NC(=O)N4CCNC4=O)C(=O)O)C",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/6479523",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "penicillin",
+    "name": "Mezlocillin",
+    "aliases": [],
+    "cid": 656511,
+    "inchikey": "YPBATNHYBCGSSN-VWPFQQQWSA-N",
+    "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)[C@@H](C3=CC=CC=C3)NC(=O)N4CCN(C4=O)S(=O)(=O)C)C(=O)O)C",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/656511",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "penicillin",
+    "name": "Hetacillin",
+    "aliases": [],
+    "cid": 443387,
+    "inchikey": "DXVUYOAEDJXBPY-NFFDBFGFSA-N",
+    "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)N3C(=O)[C@H](NC3(C)C)C4=CC=CC=C4)C(=O)O)C",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/443387",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "penicillin",
+    "name": "Ticarcillin",
+    "aliases": [],
+    "cid": 36921,
+    "inchikey": "OHKOGUYZJXTSFX-KZFFXBSXSA-N",
+    "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)[C@@H](C3=CSC=C3)C(=O)O)C(=O)O)C",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/36921",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "penicillin",
+    "name": "Propicillin",
+    "aliases": [],
+    "cid": 92879,
+    "inchikey": "HOCWPKXKMNXINF-XQERAMJGSA-N",
+    "smiles": "CCC(C(=O)N[C@H]1[C@@H]2N(C1=O)[C@H](C(S2)(C)C)C(=O)O)OC3=CC=CC=C3",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/92879",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "Estragole",
+    "aliases": [],
+    "cid": 8815,
+    "inchikey": "ZFMSMUAANRJZFM-UHFFFAOYSA-N",
+    "smiles": "COC1=CC=C(C=C1)CC=C",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/8815",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "Methyleugenol",
+    "aliases": [
+      "Methyl eugenol"
+    ],
+    "cid": 7127,
+    "inchikey": "ZYEMGPIYFIJGTP-UHFFFAOYSA-N",
+    "smiles": "COC1=C(C=C(C=C1)CC=C)OC",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/7127",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "(S)-6-Gingerol",
+    "aliases": [
+      "(6)-Gingerol"
+    ],
+    "cid": 442793,
+    "inchikey": "NLDDIKRKFXEWBK-AWEZNQCLSA-N",
+    "smiles": "CCCCC[C@@H](CC(=O)CCC1=CC(=C(C=C1)O)OC)O",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/442793",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "(E)-6-Shogaol",
+    "aliases": [
+      "trans-6-Shogaol"
+    ],
+    "cid": 5281794,
+    "inchikey": "OQWKEEOHDMUXEO-BQYQJAHWSA-N",
+    "smiles": "CCCCC/C=C/C(=O)CCC1=CC(=C(C=C1)O)OC",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/5281794",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "Demethoxycurcumin",
+    "aliases": [],
+    "cid": 5469424,
+    "inchikey": "HJTVQHVGMGKONQ-LUZURFALSA-N",
+    "smiles": "COC1=C(C=CC(=C1)/C=C/C(=O)CC(=O)/C=C/C2=CC=C(C=C2)O)O",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/5469424",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "Bisdemethoxycurcumin",
+    "aliases": [],
+    "cid": 5315472,
+    "inchikey": "PREBVFJICNPEKM-YDWXAUTNSA-N",
+    "smiles": "C1=CC(=CC=C1/C=C/C(=O)CC(=O)/C=C/C2=CC=C(C=C2)O)O",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/5315472",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "p-Cymene",
+    "aliases": [],
+    "cid": 7463,
+    "inchikey": "HFPZCAJZSCWRBC-UHFFFAOYSA-N",
+    "smiles": "CC1=CC=C(C=C1)C(C)C",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/7463",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "1,8-Cineole",
+    "aliases": [
+      "Eucalyptol"
+    ],
+    "cid": 2758,
+    "inchikey": "WEEGYLXZBRQIMU-UHFFFAOYSA-N",
+    "smiles": "CC1(C2CCC(O1)(CC2)C)C",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/2758",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "Gamma-terpinene",
+    "aliases": [],
+    "cid": 7461,
+    "inchikey": "YKFLAYDHMOASIY-UHFFFAOYSA-N",
+    "smiles": "CC1=CCC(=CC1)C(C)C",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/7461",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "Alpha-terpinene",
+    "aliases": [],
+    "cid": 7462,
+    "inchikey": "YHQGMYUVUMAZJR-UHFFFAOYSA-N",
+    "smiles": "CC1=CC=C(CC1)C(C)C",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/7462",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "Terpinolene",
+    "aliases": [],
+    "cid": 11463,
+    "inchikey": "MOYAFQVGZZPNRA-UHFFFAOYSA-N",
+    "smiles": "CC1=CCC(=C(C)C)CC1",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/11463",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "Allyl isothiocyanate",
+    "aliases": [],
+    "cid": 5971,
+    "inchikey": "ZOJBYZNEUISWFT-UHFFFAOYSA-N",
+    "smiles": "C=CCN=C=S",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/5971",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "Benzyl isothiocyanate",
+    "aliases": [],
+    "cid": 2346,
+    "inchikey": "MDKCFLQDBWCQCV-UHFFFAOYSA-N",
+    "smiles": "C1=CC=C(C=C1)CN=C=S",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/2346",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "Myristicin",
+    "aliases": [],
+    "cid": 4276,
+    "inchikey": "BNWJOHGLIBDBOB-UHFFFAOYSA-N",
+    "smiles": "COC1=CC(=CC2=C1OCO2)CC=C",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/4276",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "foam",
+    "name": "Potassium myristate",
+    "aliases": [],
+    "cid": 23686147,
+    "inchikey": "PYJBVGYZXWPIKK-UHFFFAOYSA-M",
+    "smiles": "CCCCCCCCCCCCCC(=O)[O-].[K+]",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/23686147",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "foam",
+    "name": "Potassium palmitate",
+    "aliases": [],
+    "cid": 23676743,
+    "inchikey": "MQOCIYICOGDBSG-UHFFFAOYSA-M",
+    "smiles": "CCCCCCCCCCCCCCCC(=O)[O-].[K+]",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/23676743",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "foam",
+    "name": "Sodium cetyl sulfate",
+    "aliases": [
+      "Sodium hexadecyl sulfate"
+    ],
+    "cid": 23695542,
+    "inchikey": "GGHPAKFFUZUEKL-UHFFFAOYSA-M",
+    "smiles": "CCCCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/23695542",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "foam",
+    "name": "Sodium n-tetradecyl sulfate",
+    "aliases": [
+      "Sodium myristyl sulfate"
+    ],
+    "cid": 23665770,
+    "inchikey": "UPUIQOIQVMNQAP-UHFFFAOYSA-M",
+    "smiles": "CCCCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/23665770",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "foam",
+    "name": "Sodium decyl sulfate",
+    "aliases": [],
+    "cid": 23665771,
+    "inchikey": "XZTJQQLJJCXOLP-UHFFFAOYSA-M",
+    "smiles": "CCCCCCCCCCOS(=O)(=O)[O-].[Na+]",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/23665771",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "foam",
+    "name": "Sodium 1-dodecanesulfonate",
+    "aliases": [
+      "Sodium dodecane-1-sulfonate",
+      "Sodium laurylsulfonate"
+    ],
+    "cid": 23665726,
+    "inchikey": "DAJSVUQLFFJUSX-UHFFFAOYSA-M",
+    "smiles": "CCCCCCCCCCCCS(=O)(=O)[O-].[Na+]",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/23665726",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "foam",
+    "name": "Myristamine oxide",
+    "aliases": [
+      "Tetradecyldimethylamine oxide",
+      "Myristyldimethylamine oxide"
+    ],
+    "cid": 18739,
+    "inchikey": "ONHFWHCMZAJCFB-UHFFFAOYSA-N",
+    "smiles": "CCCCCCCCCCCCCC[N+](C)(C)[O-]",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/18739",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "foam",
+    "name": "Myristyl betaine",
+    "aliases": [],
+    "cid": 64672,
+    "inchikey": "KKMIHKCGXQMFEU-UHFFFAOYSA-N",
+    "smiles": "CCCCCCCCCCCCCC[N+](C)(C)CC(=O)[O-]",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/64672",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "foam",
+    "name": "Lauramidopropyl betaine",
+    "aliases": [],
+    "cid": 20280,
+    "inchikey": "MRUAUOIMASANKQ-UHFFFAOYSA-N",
+    "smiles": "CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC(=O)[O-]",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/20280",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "foam",
+    "name": "Sodium lauroyl isethionate",
+    "aliases": [],
+    "cid": 23668826,
+    "inchikey": "BRMSVEGRHOZCAM-UHFFFAOYSA-M",
+    "smiles": "CCCCCCCCCCCC(=O)OCCS(=O)(=O)[O-].[Na+]",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/23668826",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "foam",
+    "name": "Dodecyltrimethylammonium bromide",
+    "aliases": [],
+    "cid": 14249,
+    "inchikey": "XJWSAJYUBXQQDR-UHFFFAOYSA-M",
+    "smiles": "CCCCCCCCCCCC[N+](C)(C)C.[Br-]",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/14249",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "foam",
+    "name": "Potassium dodecyl sulfate",
+    "aliases": [],
+    "cid": 23669623,
+    "inchikey": "ONQDVAFWWYYXHM-UHFFFAOYSA-M",
+    "smiles": "CCCCCCCCCCCCOS(=O)(=O)[O-].[K+]",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/23669623",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "foam",
+    "name": "Sodium caprate",
+    "aliases": [],
+    "cid": 4457968,
+    "inchikey": "FIWQZURFGYXCEO-UHFFFAOYSA-M",
+    "smiles": "CCCCCCCCCC(=O)[O-].[Na+]",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/4457968",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "foam",
+    "name": "Sodium caprylate",
+    "aliases": [
+      "Sodium octanoate"
+    ],
+    "cid": 23664772,
+    "inchikey": "BYKRNSHANADUFY-UHFFFAOYSA-M",
+    "smiles": "CCCCCCCC(=O)[O-].[Na+]",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/23664772",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "foam",
+    "name": "Sodium 4-n-dodecylbenzenesulfonate",
+    "aliases": [
+      "Sodium p-dodecylbenzenesulfonate"
+    ],
+    "cid": 4289524,
+    "inchikey": "JHJUUEHSAZXEEO-UHFFFAOYSA-M",
+    "smiles": "CCCCCCCCCCCCC1=CC=C(C=C1)S(=O)(=O)[O-].[Na+]",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/4289524",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "foam",
+    "name": "Sodium 1-tetradecanesulfonate",
+    "aliases": [
+      "Sodium tetradecane-1-sulfonate",
+      "Sodium myristylsulfonate"
+    ],
+    "cid": 23693105,
+    "inchikey": "AYFACLKQYVTXNS-UHFFFAOYSA-M",
+    "smiles": "CCCCCCCCCCCCCCS(=O)(=O)[O-].[Na+]",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/23693105",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "foam",
+    "name": "Sodium 1-hexadecanesulfonate",
+    "aliases": [
+      "Sodium hexadecane-1-sulfonate",
+      "Sodium cetylsulfonate"
+    ],
+    "cid": 23665769,
+    "inchikey": "PNGBYKXZVCIZRN-UHFFFAOYSA-M",
+    "smiles": "CCCCCCCCCCCCCCCCS(=O)(=O)[O-].[Na+]",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/23665769",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "trans-Cinnamyl alcohol",
+    "aliases": [],
+    "cid": 5315892,
+    "inchikey": "OOCCDEMITAIZTP-QPJJXVBHSA-N",
+    "smiles": "C1=CC=C(C=C1)/C=C/CO",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/5315892",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "trans-Cinnamyl acetate",
+    "aliases": [],
+    "cid": 5282110,
+    "inchikey": "WJSDHUCWMSHDCR-VMPITWQZSA-N",
+    "smiles": "CC(=O)OC/C=C/C1=CC=CC=C1",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/5282110",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "Vanillic acid",
+    "aliases": [],
+    "cid": 8468,
+    "inchikey": "WKOLLVMJNQIZCI-UHFFFAOYSA-N",
+    "smiles": "COC1=C(C=CC(=C1)C(=O)O)O",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/8468",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "p-Anisaldehyde",
+    "aliases": [
+      "4-Methoxybenzaldehyde"
+    ],
+    "cid": 31244,
+    "inchikey": "ZRSNZINYAWTAHE-UHFFFAOYSA-N",
+    "smiles": "COC1=CC=C(C=C1)C=O",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/31244",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "Benzaldehyde",
+    "aliases": [],
+    "cid": 240,
+    "inchikey": "HUMNYLRZRPPJDN-UHFFFAOYSA-N",
+    "smiles": "C1=CC=C(C=C1)C=O",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/240",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "Methyl salicylate",
+    "aliases": [],
+    "cid": 4133,
+    "inchikey": "OSWPMRLSEDHDFF-UHFFFAOYSA-N",
+    "smiles": "COC(=O)C1=CC=CC=C1O",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/4133",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "Geraniol",
+    "aliases": [],
+    "cid": 637566,
+    "inchikey": "GLZPCOQZEFWAFX-JXMROGBWSA-N",
+    "smiles": "CC(=CCC/C(=C/CO)/C)C",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/637566",
+    "panel": "справочник PubChem"
+  },
+  {
+    "group": "spice",
+    "name": "Nerol",
+    "aliases": [],
+    "cid": 643820,
+    "inchikey": "GLZPCOQZEFWAFX-YFHOEESVSA-N",
+    "smiles": "CC(=CCC/C(=C\\CO)/C)C",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/643820",
+    "panel": "справочник PubChem"
+  }
+]
