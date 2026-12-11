@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.env
+.env.*
+local_runs/
+notebooks/A01_tables/
+reports/*.aux
+reports/*.log
+reports/*.out
+reports/*.toc

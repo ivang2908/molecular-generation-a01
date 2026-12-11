@@ -1,0 +1,5 @@
+rdkit==2026.9.1
+pandas==3.0.2
+matplotlib>=3.9,<4
+nbformat>=5.10,<6
+ipykernel>=6,<8
