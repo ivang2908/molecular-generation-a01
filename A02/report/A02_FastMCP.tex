@@ -1,0 +1,86 @@
+% !TeX program = xelatex
+\documentclass[12pt,a4paper]{article}
+\usepackage[a4paper,left=22mm,right=22mm,top=21mm,bottom=20mm,headheight=15pt,headsep=6mm,footskip=11mm]{geometry}
+\usepackage{fontspec}
+\defaultfontfeatures{Ligatures=TeX}
+\setmainfont{LibertinusSerif}[Extension=.otf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic,BoldItalicFont=*-BoldItalic]
+\setsansfont{LibertinusSans}[Extension=.otf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic]
+\setmonofont{LibertinusMono-Regular.otf}[Scale=0.9]
+\usepackage{polyglossia}
+\setdefaultlanguage{russian}
+\usepackage{xcolor,booktabs,tabularx,array,ragged2e,fancyhdr}
+\usepackage[unicode,colorlinks=true]{hyperref}
+\definecolor{ink}{HTML}{1E3039}
+\definecolor{accent}{HTML}{126866}
+\definecolor{muted}{HTML}{455D61}
+\hypersetup{linkcolor=accent,urlcolor=accent,pdftitle={FastMCP и собственный сервер MCP для сравнения SMILES},
+ pdfsubject={Задание A02. Воспроизводимость и время работы двух серверов},pdfauthor={Гордиенко Иван Алексеевич}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{muted}ФИИ МГУ   ·   Сравнение молекул по SMILES}
+\fancyhead[R]{\small\sffamily\color{muted}A02   ·   Эксперимент с FastMCP}
+\fancyfoot[R]{\small\sffamily\color{muted}\thepage}
+\renewcommand{\headrulewidth}{0.25pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\setlength{\tabcolsep}{5pt}
+\setlength{\emergencystretch}{1.2em}\renewcommand{\arraystretch}{1.20}
+\newcommand{\heading}[1]{\par\addvspace{8pt}{\sffamily\bfseries\color{accent}\fontsize{15}{18}\selectfont #1\par}\nobreak}
+\newcommand{\pagetitle}[1]{{\sffamily\bfseries\color{ink}\fontsize{24}{27}\selectfont #1\par}\vspace{1pt}}
+\newcommand{\captionline}[1]{\par\addvspace{4pt}{\small\sffamily\bfseries\color{muted}#1\par}\nobreak}
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+\usepackage{tikz}
+\definecolor{blue}{HTML}{40629B}
+\fancyfoot[L]{\small\sffamily\color{muted}Гордиенко И.\,А. \enspace / \enspace 516 МС \enspace / \enspace 18 декабря 2026 г.}
+\begin{document}
+\color{ink}
+\pagetitle{Что меняет переход на FastMCP}
+{\large\sffamily Сравнение двух реализаций MCP на 30 парах SMILES\par}
+{\sffamily\color{muted}Гордиенко Иван Алексеевич \enspace · \enspace ФИИ МГУ \enspace · \enspace группа 516 МС\par}
+
+\heading{Одинаковые ответы при разном времени работы}
+Оба сервера верно классифицировали \textbf{все 30 пар}. Совпали 45 вычисленных ключей InChIKey, поля с ошибками и порядок действий. В режиме FastMCP обработка 30 пар после прогрева заняла по медиане на 176,5~мс больше. В пересчёте на одну пару разница составила около 5,9~мс.
+
+\begin{tabularx}{\linewidth}{@{}Y r r@{}}
+\toprule
+\textbf{Показатель} & \textbf{Свой сервер} & \textbf{FastMCP}\\
+\midrule
+Запуск и подключение, медиана по 6 стартам & 0,289~с & 6,425~с\\
+Обработка 30 пар, медиана по 18 сериям & 68,7~мс & 245,2~мс\\
+Диапазон времени обработки 30 пар, мс & 44,4–79,5 & 211,2–695,4\\
+Правильных ответов в каждой серии & 30/30 & 30/30\\
+\bottomrule
+\end{tabularx}
+
+\heading{Время обработки по раундам}
+{\small\color{muted}Каждая точка показывает медиану трёх серий на одном процессе. Время дано в миллисекундах без учёта запуска. \textcolor{blue}{\textbf{Круг}} обозначает свой сервер, \textcolor{accent}{\textbf{квадрат}} — FastMCP.\par}
+\begin{center}
+\begin{tikzpicture}[x=0.020cm,y=0.49cm,font=\sffamily\small]
+\foreach \x in {0,100,200,300,400,500,600}{
+ \draw[muted!17] (\x,0.65) -- (\x,6.45);
+ \node[below,text=muted] at (\x,0.60) {\x};
+}
+\foreach \y/\roundnum/\low/\high/\a/\b in {
+6/1/44.8426/230.0028/{44,8}/{230,0},
+5/2/79.4758/213.4857/{79,5}/{213,5},
+4/3/72.4856/599.5529/{72,5}/{599,6},
+3/4/68.7195/462.6258/{68,7}/{462,6},
+2/5/52.922/221.6439/{52,9}/{221,6},
+1/6/73.8242/275.2117/{73,8}/{275,2}}{
+ \node[left,text=muted] at (-18,\y) {Раунд \roundnum};
+ \draw[muted!42,line width=0.7pt] (\low,\y) -- (\high,\y);
+ \fill[blue] (\low,\y) circle[radius=2.3pt];
+ \node[left=3pt,text=blue] at (\low,\y) {\a};
+ \fill[accent] ([xshift=-2.2pt,yshift=-2.2pt]\high,\y) rectangle ++(4.4pt,4.4pt);
+ \node[right=3pt,text=accent] at (\high,\y) {\b};
+}
+\end{tikzpicture}
+\end{center}
+\heading{Как поставлен эксперимент}
+Оба сервера используют одни и те же функции RDKit. В исходной реализации разбор сообщений JSON-RPC написан вручную. В FastMCP две функции зарегистрированы через \texttt{@mcp.tool}. Клиент и способ связи через стандартные потоки процесса одинаковы.
+
+В каждом из шести раундов серверы запускались по очереди, порядок чередовался. Время запуска включает создание процесса, импорт библиотек, согласование версии MCP и чтение каталога функций. Один прогревочный проход исключён. Затем каждый процесс обработал три серии по 30 пар. В каждой серии было 100 вызовов химических функций и 60 локальных действий с инструкцией. Запросов к языковым моделям не было.
+
+\heading{Практический вывод}
+При выборе FastMCP стоит запускать сервер один раз на всю серию. Основная задержка в этом опыте приходилась на старт. Результаты относятся к данной машине и одному последовательному клиенту. Повторы измеряют разброс времени на тех же парах.
+
+{\small\color{muted}Windows · Python 3.13.6 · RDKit 2026.09.1 · FastMCP 2.14.7 · MCP SDK 1.30.0\\
+\href{https://github.com/ivang2908/molecular-generation-a01/tree/main/A02/benchmark_results}{Таблицы измерений} \enspace · \enspace \href{https://github.com/ivang2908/molecular-generation-a01/blob/main/A02/benchmark.py}{Код эксперимента} \enspace · \enspace \href{https://gofastmcp.com/docs/v2/servers/tools}{Документация FastMCP}\par}
+\end{document}
