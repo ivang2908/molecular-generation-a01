@@ -1,4 +1,4 @@
-**[ДЗ №2 · Сравнение молекул по SMILES с помощью MCP](A02/)** · [Ноутбук](A02/A02_MultiModel.ipynb) · [Основной отчёт](A02/report/A02_report.pdf) · [Пилот четырёх моделей](A02/report/A02_MultiModel_Pilot.pdf)
+**[ДЗ №2 · Сравнение молекул по SMILES](A02/)** · [Отчёт с Ketcher, LangChain и ChemCrow](A02/report/A02_FastMCP.pdf) · [Схема pipeline](A02/report/A02_Pipeline.pdf) · [Ноутбук](A02/A02_FastMCP.ipynb) · [Пилот четырёх моделей](A02/report/A02_MultiModel_Pilot.pdf)
 
 # A01 · Генерация молекул языковыми моделями
 
