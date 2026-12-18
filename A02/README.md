@@ -1,8 +1,10 @@
 # A02 · Сравнение молекул по SMILES
 
-**Гордиенко Иван Алексеевич · ФИИ МГУ · группа 516 МС**
+**Гордиенко Иван Алексеевич · ФИИ МГУ**
 
-[Основной отчёт (PDF)](report/A02_report.pdf) · [Пилот четырёх моделей (PDF)](report/A02_MultiModel_Pilot.pdf) · [Сравнение с FastMCP (PDF)](report/A02_FastMCP.pdf)
+**[Сводный отчёт о FastMCP, Tools, Skills и API (PDF, 4 страницы)](report/A02_FastMCP.pdf)** · [XeLaTeX](report/A02_FastMCP.tex)
+
+[Локальный эксперимент (PDF)](report/A02_report.pdf) · [Пилот четырёх моделей (PDF)](report/A02_MultiModel_Pilot.pdf)
 
 [Исходный ноутбук](A02_MultiModel.ipynb) · [Ноутбук с FastMCP](A02_FastMCP.ipynb)
 
