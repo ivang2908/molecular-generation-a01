@@ -1,0 +1,7 @@
+{
+  "python": "3.13.6",
+  "system": "Windows",
+  "fastmcp": "2.14.7",
+  "mcp": "1.30.0",
+  "rdkit": "2026.9.1"
+}

@@ -1,0 +1,13 @@
+round,position,backend,startup_ms
+1,1,manual,218.9639
+1,2,fastmcp,5984.453
+2,1,fastmcp,5280.598
+2,2,manual,351.291
+3,1,manual,389.4994
+3,2,fastmcp,8109.0465
+4,1,fastmcp,6865.7127
+4,2,manual,290.509
+5,1,manual,284.1081
+5,2,fastmcp,5580.2769
+6,1,fastmcp,6868.9454
+6,2,manual,288.3605

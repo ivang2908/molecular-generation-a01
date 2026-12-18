@@ -1,0 +1,3 @@
+backend,starts,series,median_startup_ms,median_series_ms,min_series_ms,max_series_ms,median_series_ms_per_pair,correct_per_series,mcp_calls_per_series
+manual,6,18,289.4348,68.7264,44.4339,79.4828,2.2909,30,100
+fastmcp,6,18,6425.0829,245.1951,211.1586,695.3652,8.1732,30,100
