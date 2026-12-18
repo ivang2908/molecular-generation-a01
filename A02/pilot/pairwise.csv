@@ -1,0 +1,7 @@
+model_a,model_b,both_completed,disagree,only_a_correct,only_b_correct
+openai/gpt-4.1-mini,google/gemini-3.1-flash-lite,3,0,0,0
+openai/gpt-4.1-mini,qwen/qwen3.5-9b,3,0,0,0
+openai/gpt-4.1-mini,moonshotai/kimi-k2.5,3,0,0,0
+google/gemini-3.1-flash-lite,qwen/qwen3.5-9b,3,0,0,0
+google/gemini-3.1-flash-lite,moonshotai/kimi-k2.5,3,0,0,0
+qwen/qwen3.5-9b,moonshotai/kimi-k2.5,3,0,0,0

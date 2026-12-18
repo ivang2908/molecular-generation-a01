@@ -1,0 +1,13 @@
+id,model,expected,status,prediction,correct,calls,skill_loads,chem_calls,http_calls,diagnostic
+A02-01,openai/gpt-4.1-mini,same,ok,same,True,6,1,4,7,
+A02-01,google/gemini-3.1-flash-lite,same,ok,same,True,6,1,4,7,
+A02-01,qwen/qwen3.5-9b,same,ok,same,True,6,1,4,7,
+A02-01,moonshotai/kimi-k2.5,same,ok,same,True,6,1,4,7,
+A02-02,openai/gpt-4.1-mini,different,ok,different,True,6,1,4,7,
+A02-02,google/gemini-3.1-flash-lite,different,ok,different,True,6,1,4,7,
+A02-02,qwen/qwen3.5-9b,different,ok,different,True,6,1,4,7,
+A02-02,moonshotai/kimi-k2.5,different,ok,different,True,6,1,4,7,
+A02-03,openai/gpt-4.1-mini,invalid,ok,invalid,True,3,1,1,4,
+A02-03,google/gemini-3.1-flash-lite,invalid,ok,invalid,True,3,1,1,4,
+A02-03,qwen/qwen3.5-9b,invalid,ok,invalid,True,3,1,1,4,
+A02-03,moonshotai/kimi-k2.5,invalid,ok,invalid,True,3,1,1,4,

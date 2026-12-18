@@ -1,0 +1,13 @@
+attempt,status,prediction,http_calls,calls,http_error,diagnostic,skill_loads,chem_calls,model,id,expected,correct,elapsed_s,known_cost_rub,priced_http
+1,ok,same,7,6,,,1,4,google/gemini-3.1-flash-lite,A02-01,same,True,6.379,0.363709,7
+2,ok,same,7,6,,,1,4,openai/gpt-4.1-mini,A02-01,same,True,8.801,0.408848,7
+3,ok,same,7,6,,,1,4,qwen/qwen3.5-9b,A02-01,same,True,4.981,0.08624105,7
+4,ok,same,7,6,,,1,4,moonshotai/kimi-k2.5,A02-01,same,True,6.362,0.324461,7
+5,ok,different,7,6,,,1,4,google/gemini-3.1-flash-lite,A02-02,different,True,7.401,0.371081,7
+6,ok,different,7,6,,,1,4,openai/gpt-4.1-mini,A02-02,different,True,8.874,0.419248,7
+7,ok,different,7,6,,,1,4,qwen/qwen3.5-9b,A02-02,different,True,5.507,0.08774632,7
+8,ok,different,7,6,,,1,4,moonshotai/kimi-k2.5,A02-02,different,True,7.773,0.334541,7
+9,ok,invalid,4,3,,,1,1,google/gemini-3.1-flash-lite,A02-03,invalid,True,2.823,0.157122,4
+10,ok,invalid,4,3,,,1,1,openai/gpt-4.1-mini,A02-03,invalid,True,4.484,0.177295,4
+11,ok,invalid,4,3,,,1,1,moonshotai/kimi-k2.5,A02-03,invalid,True,3.76,0.169821,4
+12,ok,invalid,4,3,,,1,1,qwen/qwen3.5-9b,A02-03,invalid,True,5.702,0.03849053,4

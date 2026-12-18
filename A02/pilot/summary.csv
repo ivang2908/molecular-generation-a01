@@ -1,0 +1,5 @@
+model,planned,attempted,completed,correct,missing,protocol_failures,technical_errors,coverage,correct_per_planned,accuracy_completed,macro_f1,mean_calls,median_calls,mean_seconds,http_calls,priced_http,known_cost_rub
+openai/gpt-4.1-mini,3,3,3,3,0,0,0,1.0,1.0,1.0,1.0,5,6,7.386333333333334,18,18,1.005391
+google/gemini-3.1-flash-lite,3,3,3,3,0,0,0,1.0,1.0,1.0,1.0,5,6,5.534333333333333,18,18,0.891912
+qwen/qwen3.5-9b,3,3,3,3,0,0,0,1.0,1.0,1.0,1.0,5,6,5.3966666666666665,18,18,0.212478
+moonshotai/kimi-k2.5,3,3,3,3,0,0,0,1.0,1.0,1.0,1.0,5,6,5.965,18,18,0.828823

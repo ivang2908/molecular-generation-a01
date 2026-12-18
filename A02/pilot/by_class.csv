@@ -1,0 +1,13 @@
+model,expected,planned,completed,correct
+openai/gpt-4.1-mini,same,1,1,1
+openai/gpt-4.1-mini,different,1,1,1
+openai/gpt-4.1-mini,invalid,1,1,1
+google/gemini-3.1-flash-lite,same,1,1,1
+google/gemini-3.1-flash-lite,different,1,1,1
+google/gemini-3.1-flash-lite,invalid,1,1,1
+qwen/qwen3.5-9b,same,1,1,1
+qwen/qwen3.5-9b,different,1,1,1
+qwen/qwen3.5-9b,invalid,1,1,1
+moonshotai/kimi-k2.5,same,1,1,1
+moonshotai/kimi-k2.5,different,1,1,1
+moonshotai/kimi-k2.5,invalid,1,1,1
