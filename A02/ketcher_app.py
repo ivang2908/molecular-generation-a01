@@ -2,9 +2,11 @@
 from pathlib import Path
 
 import streamlit as st
+from langsmith import tracing_context
 from streamlit_ketcher import st_ketcher
 
-from harness import ComparisonAgent, ToolFailure, connection, make_prompt
+from harness import ToolFailure, connection
+from langchain_pipeline import build_chain
 
 
 BASE = Path(__file__).resolve().parent
@@ -69,20 +71,22 @@ def show_result(result):
             st.caption("Даже при сходстве 1,0000 ключи могут различаться. Метка зависит от полных InChIKey.")
     with st.expander("Журнал действий"):
         st.dataframe(result["events"], hide_index=True)
+    with st.expander("Инструменты · JSON для OpenAI function calling"):
+        st.caption("Клиент преобразовал описания MCP в StructuredTool и экспортировал их в JSON. Запрос к API не отправлялся.")
+        st.json(result["tool_schemas"])
 
 
 def main():
     st.set_page_config(page_title="A02 · Сравнение молекул", layout="wide")
     st.title("Сравнение молекул")
-    st.caption("A02 · Локальная проверка через MCP и RDKit без запросов к языковым моделям")
+    st.caption("A02 · LangChain управляет проверкой через FastMCP и RDKit. Языковая модель не требуется.")
     diagram = BASE / "report" / "A02_Pipeline.png"
     if diagram.is_file():
-        with st.expander("Как устроен pipeline · Harness, Tools и Skills"):
+        with st.expander("Как устроен pipeline · LangChain, Harness, Tools и Skills"):
             st.image(str(diagram), width="stretch")
             st.caption(
-                "Блокчейн показан как возможное расширение. Хеш журнала помог бы "
-                "обнаружить изменения файла после публикации. Химические выводы "
-                "проверяются по контрольным парам. В этом приложении нет транзакций."
+                "При подключении клиент читает tools/list и создаёт инструменты LangChain. "
+                "После сравнения откройте раздел «Инструменты», чтобы посмотреть их JSON."
             )
     if "pair" not in state:
         load_pair(("", ""))
@@ -100,8 +104,9 @@ def main():
         state.pop("last_result", None)
         try:
             with st.spinner("Запускаем локальный сервер и проверяем структуры…"):
-                with connection(BASE, backend=backend) as client:
-                    result = ComparisonAgent(client, BASE).run(make_prompt(*pair))
+                with tracing_context(enabled=False), connection(BASE, backend=backend) as client:
+                    a, b = pair
+                    result = build_chain(client, BASE).invoke({"a": a, "b": b})
             state.last_result = (inputs, result)
         except (ToolFailure, OSError, ValueError):
             st.error("Ошибка локального сервера. Проверьте зависимости и повторите запуск. Метка не присвоена.")

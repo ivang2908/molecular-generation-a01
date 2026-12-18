@@ -2,7 +2,7 @@
 
 **Гордиенко Иван Алексеевич · ФИИ МГУ**
 
-**[Отчёт со схемой работы harness, Ketcher и ChemCrow (PDF, 5 страниц)](report/A02_FastMCP.pdf)** · [XeLaTeX](report/A02_FastMCP.tex)
+**[Отчёт о Ketcher, LangChain, FastMCP и ChemCrow (PDF, 5 страниц)](report/A02_FastMCP.pdf)** · [XeLaTeX](report/A02_FastMCP.tex)
 
 [Первый слайд со схемой pipeline (PDF, 16∶9)](report/A02_Pipeline.pdf) · [Исходник слайда](report/A02_Pipeline.tex) · [Изображение в Ketcher](report/A02_Pipeline.png)
 
@@ -34,22 +34,52 @@ python -m streamlit run ketcher_app.py --server.address 127.0.0.1 --browser.gath
 flowchart TD
     K["Два рисунка Ketcher"] -->|Apply| S["SMILES A и B"]
     F["Текст или CSV"] --> S
-    S --> H["harness.py · инструкция compare"]
+    S --> P["LangChain · validate_pair"]
+    P --> H["harness.py · инструкция compare"]
     A["Агент ChemCrow"] -.->|ComparePair| H
     H -.->|Отдельный пилот| L["Модель через ProxyAPI"]
     L -.->|Следующий шаг| H
-    H --> R["FastMCP и RDKit · SMILES в InChI"]
+    H --> C["MCP tools/list → LangChain StructuredTool"]
+    C -->|Экспорт описаний| J["OpenAI function calling · tools.json"]
+    C -->|Вызовы| R["FastMCP и RDKit · SMILES в InChI"]
     R -->|Ошибка| I["invalid · указать поле"]
     R -->|Успех| B["InChI в InChIKey"]
     B -->|Есть только A| R
     B -->|Есть A и B| D["Сравнить полные ключи"]
     D --> M["same или different"]
     M -->|При включённом ChemCrow| T["Сходство по Танимото"]
+    T --> V["LangChain · validate_answer"]
+    M -->|Базовый режим| V
+    I --> V
 ```
 
-### Комментарий о блокчейне
+### LangChain и единый формат инструментов
 
-В A02 версии кода и CSV хранятся в Git. Если бы несколько лабораторий хотели независимо сверять общий журнал, можно было бы разместить хеш файла `trace.csv` в распределённом реестре. Так можно обнаружить изменения файла после публикации. Правильность химических выводов проверяется повторным расчётом на эталонных парах. В проекте блокчейн не подключён, транзакций не было. Подробнее о принципе работы реестра см. [NIST IR 8202](https://doi.org/10.6028/NIST.IR.8202).
+Оба режима Ketcher используют [цепочку LangChain](langchain_pipeline.py). В `build_chain` объединены три шага LCEL — `validate_pair | compare | validate_answer`. Первый пропускает только поля `a` и `b`, второй выполняет инструкцию через harness, последний сверяет вывод с ключами или сообщением об ошибке. Внешняя трассировка выключена. Варианты с агентом ChemCrow и прежним пилотом ProxyAPI запускаются отдельно.
+
+При подключении [клиент](harness.py) один раз запрашивает каталог `tools/list`. В [mcp_to_langchain](langchain_pipeline.py) проверяются имя инструмента и `inputSchema`. По схеме создаётся строгая модель аргументов Pydantic и вызываемый объект `StructuredTool`. Адаптер поддерживает три локальных инструмента A02 и отклоняет несовместимые схемы. Сами вызовы идут на сервер MCP через `tools/call`.
+
+Для [экспорта описаний](langchain_results/tools.json) используется `convert_to_openai_tool(..., strict=True)`. Это формат массива `tools` для OpenAI Chat Completions. Данные молекул в каталог не попадают. В интерфейсе раскройте **Инструменты · JSON для OpenAI function calling** после сравнения. Чтобы увидеть все три функции, выберите сервер с ChemCrow.
+
+| Поле MCP | В LangChain | В JSON OpenAI |
+|---|---|---|
+| `name` | `StructuredTool.name` | `function.name` |
+| `description` | `StructuredTool.description` | `function.description` |
+| `inputSchema` | `StructuredTool.args_schema` | `function.parameters` |
+
+Например, для `smiles_to_inchi` обязателен единственный строковый аргумент `smiles`. Для `chemcrow_similarity` обязательны `a` и `b`. Лишние поля запрещены. Экспорт JSON выполняется локально. Платный пилот из раздела ниже использовал прежний протокол, без этого экспорта.
+
+Для воспроизведения из папки `A02` выполните
+
+```bash
+python -m pip install -r requirements-langchain.txt
+python -m unittest -v test_tool_conversion
+python langchain_pipeline.py --out local_runs/langchain
+```
+
+Для каждой пары скрипт запускает один и тот же серверный расчёт напрямую и через LangChain. Совпали все 30 меток, ключи, значения сходства и последовательности из 180 действий на каждый вариант. Время вызовов при сверке не учитывается. На контрольном наборе верны 30 из 30 ответов.
+
+[Метрики](langchain_results/metrics.csv) · [Сравнение по парам](langchain_results/pairs.csv) · [Журнал LangChain](langchain_results/trace.csv) · [Стандартный JSON](langchain_results/tools.json) · [Документация LangChain](https://reference.langchain.com/python/langchain-core/utils/function_calling/convert_to_openai_tool)
 
 ### ChemCrow в локальном режиме
 

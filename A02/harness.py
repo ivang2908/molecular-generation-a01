@@ -78,6 +78,8 @@ class StdioClient:
             expected.add(SIMILARITY)
         if names != expected or len(listing["tools"]) != len(expected):
             raise ToolFailure("unexpected_tool_catalog")
+        # Reuse the server's actual schemas without another tools/list round trip.
+        self.tool_specs = tuple(listing["tools"])
         return hello["serverInfo"]
 
     def call(self, name, value):
