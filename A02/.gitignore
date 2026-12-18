@@ -3,6 +3,8 @@ __pycache__/
 .ipynb_checkpoints/
 .env
 .env.*
+.venv*/
+local_runs/
 A02_multi_*/
 *.log
 *.aux

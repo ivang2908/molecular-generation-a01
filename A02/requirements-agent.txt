@@ -1,0 +1,7 @@
+# Optional ChemCrow agent only. Use its own Python 3.11 environment.
+chemcrow==0.3.24
+langchain==0.0.275
+pydantic<2
+numpy<2
+rdkit==2026.9.1
+setuptools<81

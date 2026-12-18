@@ -1,0 +1,3 @@
+-r requirements-fastmcp.txt
+streamlit==1.68.0
+streamlit-ketcher==0.0.1

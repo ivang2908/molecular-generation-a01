@@ -1,5 +1,6 @@
 """A02: deterministic agent for comparing two SMILES via MCP stdio."""
 import json
+import math
 import os
 import queue
 import re
@@ -12,6 +13,7 @@ from time import perf_counter
 
 PROTOCOL = "2025-06-18"
 PIPES = {"smiles_to_inchi": "smiles", "inchi_to_inchikey": "inchi"}
+SIMILARITY = "chemcrow_similarity"
 KEY = re.compile(r"[A-Z]{14}-[A-Z]{8}SA-[A-Z]")
 REQUEST = "Сравни два SMILES по полным Standard InChIKey.\n"
 
@@ -27,8 +29,9 @@ class InvalidSmiles(ValueError):
 class StdioClient:
     """One outstanding request at a time, with a bounded wait for each result."""
 
-    def __init__(self, process):
+    def __init__(self, process, backend="manual"):
         self.process = process
+        self.backend = backend
         self.sequence = 0
         self.inbox = queue.Queue()
         self.reader = threading.Thread(target=self._receive, daemon=True)
@@ -70,7 +73,10 @@ class StdioClient:
         self.send({"method": "notifications/initialized"})
         listing = self.rpc("tools/list", {})
         names = {item["name"] for item in listing["tools"]}
-        if names != set(PIPES):
+        expected = set(PIPES)
+        if self.backend == "chemcrow":
+            expected.add(SIMILARITY)
+        if names != expected or len(listing["tools"]) != len(expected):
             raise ToolFailure("unexpected_tool_catalog")
         return hello["serverInfo"]
 
@@ -89,11 +95,27 @@ class StdioClient:
             raise ToolFailure("bad_key")
         return answer
 
+    def similarity(self, a, b):
+        """Only available in the extended backend. Never split salts at a dot."""
+        if self.backend != "chemcrow":
+            raise ToolFailure("similarity_not_enabled")
+        res = self.rpc("tools/call", {"name": SIMILARITY, "arguments": {"a": a, "b": b}})
+        if res.get("isError"):
+            raise ToolFailure("chemcrow_failed")
+        try:
+            score = float(res["content"][0]["text"])
+        except (ValueError, KeyError, TypeError, IndexError) as exc:
+            raise ToolFailure("invalid_score") from exc
+        if not math.isfinite(score) or not 0 <= score <= 1:
+            raise ToolFailure("invalid_score")
+        return score
+
 
 @contextmanager
-def connection(project, backend="manual"):
+def connection(project, backend="manual", *, python_executable=None):
     """Select a trusted server entry point while preserving the original default."""
-    servers = {"manual": "mcp_inchi_server.py", "fastmcp": "fastmcp_inchi_server.py"}
+    servers = {"manual": "mcp_inchi_server.py", "fastmcp": "fastmcp_inchi_server.py",
+               "chemcrow": "chemcrow_server.py"}
     if backend not in servers:
         raise ValueError("unknown_backend")
     server = Path(project).resolve() / servers[backend]
@@ -104,10 +126,10 @@ def connection(project, backend="manual"):
                "APPDATA", "LOCALAPPDATA", "LANG", "LD_LIBRARY_PATH", "CONDA_PREFIX"}
     env = {k: v for k, v in os.environ.items() if k.upper() in allowed}
     with subprocess.Popen(
-        [sys.executable, "-u", str(server)], cwd=server.parent, env=env,
+        [str(python_executable or sys.executable), "-u", str(server)], cwd=server.parent, env=env,
         stdin=subprocess.PIPE, stdout=subprocess.PIPE, text=True, encoding="utf-8",
     ) as process:
-        client = StdioClient(process)
+        client = StdioClient(process, backend)
         try:
             client.info = client.initialize()
             yield client
@@ -166,7 +188,8 @@ class ComparisonAgent:
         keys = {}
 
         def invoke(name, field, function, *args):
-            if len(events) >= 6:
+            # The compare skill has six steps. Only an optional post-check may follow.
+            if len(events) >= (7 if name == SIMILARITY else 6):
                 raise ToolFailure("call_budget_exceeded")
             before = perf_counter()
             event = {"step": len(events) + 1, "tool": name, "field": field, "status": "ok"}
@@ -208,10 +231,19 @@ class ComparisonAgent:
         else:
             label = "same" if keys["a"] == keys["b"] else "different"
             prefix_label = "same" if keys["a"][:14] == keys["b"][:14] else "different"
+        extra = {}
+        if getattr(self.client, "backend", "manual") == "chemcrow":
+            # Keep the original label even when both fingerprints happen to coincide.
+            extra["tanimoto"] = None
+            if not invalid_field:
+                extra["tanimoto"] = invoke(SIMILARITY, "ab", self.client.similarity,
+                                           pair["a"], pair["b"])
         return {
+            **extra,
             "label": label, "prefix": prefix_label, "invalid_field": invalid_field,
             "key_a": keys.get("a", ""), "key_b": keys.get("b", ""),
-            "calls": len(events), "chem_calls": sum(e["tool"] in PIPES for e in events),
+            "calls": len(events), "chem_calls": sum(
+                e["tool"] in PIPES or e["tool"] == SIMILARITY for e in events),
             "skill_loads": sum(e["tool"] == "load_skill" for e in events),
             "ms": round(1000 * (perf_counter() - started), 4), "events": events,
         }
