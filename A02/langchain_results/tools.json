@@ -1,0 +1,66 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "smiles_to_inchi",
+      "description": "Convert one unnamed SMILES string to Standard InChI.",
+      "parameters": {
+        "properties": {
+          "smiles": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "smiles"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "strict": true
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "inchi_to_inchikey",
+      "description": "Convert Standard InChI to the full Standard InChIKey.",
+      "parameters": {
+        "properties": {
+          "inchi": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "inchi"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "strict": true
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "chemcrow_similarity",
+      "description": "Morgan/Tanimoto similarity from ChemCrow for two valid, separate SMILES.",
+      "parameters": {
+        "properties": {
+          "a": {
+            "type": "string"
+          },
+          "b": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "a",
+          "b"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "strict": true
+    }
+  }
+]
