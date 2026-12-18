@@ -1,0 +1,7 @@
+rdkit>=2024.3
+pandas>=2.0
+matplotlib>=3.7
+Pillow>=9.4
+ipython>=8.12
+ipykernel>=6.22
+requests>=2.31

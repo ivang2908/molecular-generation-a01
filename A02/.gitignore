@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+A02_multi_*/
+*.log
+*.aux
+*.out
+*.synctex.gz
