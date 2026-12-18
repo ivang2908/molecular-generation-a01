@@ -1,0 +1,4 @@
+method,correct,n,accuracy,macro_f1,f1_same,f1_different,f1_invalid
+fastmcp,30,30,1.0,1.0,1.0,1.0,1.0
+extended,30,30,1.0,1.0,1.0,1.0,1.0
+score_rule,24,30,0.8,0.7916666666666666,0.75,0.625,1.0
