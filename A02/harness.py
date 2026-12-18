@@ -64,7 +64,7 @@ class StdioClient:
         hello = self.rpc("initialize", {
             "protocolVersion": PROTOCOL, "capabilities": {},
             "clientInfo": {"name": "a02-client", "version": "1.0"},
-        }, timeout=60)
+        }, timeout=180)  # Initial imports can be slow on a fresh Windows environment.
         if hello["protocolVersion"] != PROTOCOL or "tools" not in hello["capabilities"]:
             raise ToolFailure("protocol_mismatch")
         self.send({"method": "notifications/initialized"})
@@ -91,8 +91,12 @@ class StdioClient:
 
 
 @contextmanager
-def connection(project):
-    server = Path(project).resolve() / "mcp_inchi_server.py"
+def connection(project, backend="manual"):
+    """Select a trusted server entry point while preserving the original default."""
+    servers = {"manual": "mcp_inchi_server.py", "fastmcp": "fastmcp_inchi_server.py"}
+    if backend not in servers:
+        raise ValueError("unknown_backend")
+    server = Path(project).resolve() / servers[backend]
     if not server.is_file():
         raise FileNotFoundError(server)
     # Pass only OS and Python runtime settings to the child process.
