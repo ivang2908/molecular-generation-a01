@@ -1,0 +1,118 @@
+% !TeX program = xelatex
+\documentclass[12pt,a4paper]{article}
+\usepackage[a4paper,left=22mm,right=22mm,top=21mm,bottom=20mm,headheight=15pt,headsep=6mm,footskip=11mm]{geometry}
+\usepackage{fontspec}
+\defaultfontfeatures{Ligatures=TeX}
+\setmainfont{LibertinusSerif}[Extension=.otf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic,BoldItalicFont=*-BoldItalic]
+\setsansfont{LibertinusSans}[Extension=.otf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic]
+\setmonofont{LibertinusMono-Regular.otf}[Scale=0.9]
+\usepackage{polyglossia}
+\setdefaultlanguage{russian}
+\usepackage{xcolor,booktabs,tabularx,array,ragged2e,fancyhdr}
+\usepackage[unicode,colorlinks=true]{hyperref}
+\definecolor{ink}{HTML}{1E3039}
+\definecolor{accent}{HTML}{126866}
+\definecolor{muted}{HTML}{455D61}
+\hypersetup{linkcolor=accent,urlcolor=accent,pdftitle={Сравнение молекул по SMILES с помощью четырёх языковых моделей},
+ pdfsubject={Задание A02. Пилотный эксперимент с четырьмя моделями через ProxyAPI},pdfauthor={Гордиенко Иван Алексеевич}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{muted}ФИИ МГУ   ·   Сравнение молекул по SMILES}
+\fancyhead[R]{\small\sffamily\color{muted}A02   ·   Пилотная серия}
+\fancyfoot[R]{\small\sffamily\color{muted}\thepage}
+\renewcommand{\headrulewidth}{0.25pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\setlength{\tabcolsep}{5pt}
+\setlength{\emergencystretch}{1.2em}\renewcommand{\arraystretch}{1.24}
+\newcommand{\heading}[1]{\par\addvspace{8pt}{\sffamily\bfseries\color{accent}\fontsize{15}{18}\selectfont #1\par}\nobreak}
+\newcommand{\pagetitle}[1]{{\sffamily\bfseries\color{ink}\fontsize{24}{27}\selectfont #1\par}\vspace{1pt}}
+\newcommand{\captionline}[1]{\par\addvspace{4pt}{\small\sffamily\bfseries\color{muted}#1\par}\nobreak}
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+\definecolor{bargray}{HTML}{6A8695}
+\definecolor{barback}{HTML}{EBF0F1}
+\newcommand{\costbar}[2]{\makebox[63mm][l]{\rlap{\color{barback}\rule{63mm}{7pt}}{\color{#1}\rule{#2mm}{7pt}}}}
+\newcommand{\mkey}[2]{\texttt{QTBSBXVTEAMEQO-{\color{accent}#1}-N}\hfill{\small\color{muted}#2}}
+\fancyfoot[L]{\small\sffamily\color{muted}Гордиенко И.\,А. \enspace / \enspace 516 МС \enspace / \enspace 18 декабря 2026 г.}
+\begin{document}
+\color{ink}
+\pagetitle{Сравнение молекул по SMILES}
+{\large\sffamily Четыре языковые модели с доступом к инструментам MCP\par}
+{\sffamily\color{muted}Гордиенко Иван Алексеевич \enspace · \enspace ФИИ МГУ \enspace · \enspace группа 516 МС\par}
+
+\heading{Результат пилотной серии}
+\textbf{Все 12 ответов совпали с разметкой.} Каждая модель получила одни и те же три пары и выполнила все шаги в заданном порядке. Технических ошибок не было. За три пары GPT-4.1 mini обошлась в 4,73 раза дороже, чем Qwen3.5-9B.
+
+\heading{Какие различия удалось обнаружить}
+Для двух допустимых записей SMILES критерием совпадения служило равенство полных стандартных InChIKey. Если хотя бы одна строка не проходила проверку, агент возвращал \texttt{invalid}. Разметку подготовили до запуска моделей и независимо от их ответов проверили в RDKit 2026.09.1.
+
+\begin{tabularx}{\linewidth}{@{}l Y Y l@{}}
+\toprule
+\textbf{Пара} & \textbf{Строка A} & \textbf{Строка B} & \textbf{Ответ всех моделей}\\
+\midrule
+A02-01 & \texttt{CC(O)=O} & \texttt{OC(C)=O} & \texttt{same}\\
+A02-02 & \texttt{[13CH3]C(=O)O} & \texttt{C[13C](=O)O} & \texttt{different}\\
+A02-03 & \texttt{C(C)(C)(C)(C)C} & \texttt{CCO} & \texttt{invalid}\\
+\bottomrule
+\end{tabularx}
+
+\vspace{2pt}В первой паре изменился лишь порядок записи атомов уксусной кислоты. Во второй метку $^{13}\mathrm{C}$ перенесли с метильного атома углерода на карбоксильный. В третьей паре у центрального атома углерода в строке A пять одинарных связей. RDKit отклонил эту запись до обработки строки B.
+
+\heading{Стоимость и время обработки}
+\begin{tabularx}{\linewidth}{@{}Y l r r@{}}
+\toprule
+\textbf{Модель} & \textbf{Расходы на серию} & \textbf{Руб.} & \textbf{Секунд на пару}\\
+\midrule
+Qwen3.5-9B & \costbar{accent}{12.68} & 0,2125 & 5,397\\
+Kimi K2.5 & \costbar{bargray}{49.45} & 0,8288 & 5,965\\
+Gemini 3.1 Flash-Lite & \costbar{bargray}{53.25} & 0,8919 & 5,534\\
+GPT-4.1 mini & \costbar{bargray}{60.00} & 1,0054 & 7,386\\
+\bottomrule
+\end{tabularx}
+
+{\small\color{muted}Длина полосы пропорциональна расходам. Для каждой модели учтены все 18 HTTP-запросов через ProxyAPI. Время усреднено по трём парам и включает работу инструментов.\par}
+
+\textbf{Всего потрачено 2,94 руб.} Qwen быстрее остальных обработала первые две пары. На третьей паре быстрее всех ответила Gemini за 2,82~с. Для той же пары Qwen потребовалось 5,70~с. На разовые замеры могла повлиять задержка сети.
+
+\heading{Что можно заключить по трём парам}
+У каждой модели точность составила 100\,\%, а макро-F1, среднее значение F1 по трём классам, равно 1,00. На каждый класс приходится один пример. По трём примерам судить о преимуществе какой-либо модели в точности нельзя.
+
+\newpage
+\pagetitle{Как агент принимает решение}
+\heading{Проверка по полному ключу}
+Модель получает две строки без эталонной метки. Сначала она запрашивает список инструкций через \texttt{list\_skills} и загружает \texttt{compare} через \texttt{load\_skill}. Затем для каждого поля вызывает \texttt{smiles\_to\_inchi} и \texttt{inchi\_to\_inchikey}. Химические вычисления выполняет локальный сервер MCP с RDKit.
+
+Пара A02-02 показывает, зачем сравнивать ключи целиком. При повторном расчёте для двух положений изотопной метки получены следующие ключи.
+
+\begin{tabularx}{\linewidth}{@{}l Y@{}}
+\toprule
+\textbf{Поле} & \textbf{Полный InChIKey и положение метки}\\
+\midrule
+A & \mkey{OUBTZVSYSA}{Метильная группа}\\
+B & \mkey{VQEHIDDOSA}{Карбоксильная группа}\\
+\bottomrule
+\end{tabularx}
+
+Первый блок из 14 символов совпадает. Сравнение только этого блока привело бы к ложному ответу \texttt{same}. Все четыре модели правильно учли различие во втором блоке.
+
+\heading{Сколько действий нужно после запроса?}
+Действием считается один вызов инструмента, включая поиск и чтение инструкции. После каждого вызова клиент передаёт модели его результат. Последний HTTP-запрос нужен для выдачи итоговой метки.
+
+\captionline{Число вызовов на одну модель по журналу исполнения}
+\begin{tabularx}{\linewidth}{@{}Y r r r r@{}}
+\toprule
+\textbf{Пара} & \textbf{Инструкции} & \textbf{Химические функции} & \textbf{Действия} & \textbf{HTTP}\\
+\midrule
+A02-01 & 2 & 4 & 6 & 7\\
+A02-02 & 2 & 4 & 6 & 7\\
+A02-03 & 2 & 1 & 3 & 4\\
+\midrule
+\textbf{Всего} & \textbf{6} & \textbf{9} & \textbf{15} & \textbf{18}\\
+\bottomrule
+\end{tabularx}
+
+В среднем потребовалось пять действий на пару, медиана равна шести. Для четырёх моделей в журнале записано 60 действий и 72 HTTP-запроса. Все четыре результата \texttt{invalid\_smiles} относятся к A02-03. Длина цепочки определялась инструкцией и местом ошибки во входных данных.
+
+\heading{Как ограничить нежелательные действия?}
+Входная строка может содержать постороннюю команду. Поэтому модель указывает только поле A или B, а клиент сам берёт его значение из исходной пары. Клиент проверяет имя и аргументы функции, порядок вызовов и лимит в шесть действий. Это ограничивает подмену данных и повторные вызовы. Сетевой сбой учитывается отдельно и не даёт основания объявить молекулу некорректной.
+
+\heading{Данные эксперимента}
+В серии \texttt{A02\_multi\_series01\_03.zip} использованы первые три пары из 30. В файле \texttt{attempts.csv} сохранены ответы, время и стоимость. Файл \texttt{trace.csv} содержит последовательность действий, а \texttt{protocol.json} — параметры запуска.
+\end{document}

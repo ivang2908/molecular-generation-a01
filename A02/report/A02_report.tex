@@ -1,0 +1,90 @@
+% !TeX program = xelatex
+\documentclass[12pt,a4paper]{article}
+\usepackage[a4paper,left=22mm,right=22mm,top=21mm,bottom=20mm,headheight=15pt,headsep=6mm,footskip=11mm]{geometry}
+\usepackage{fontspec}
+\defaultfontfeatures{Ligatures=TeX}
+\setmainfont{LibertinusSerif}[Extension=.otf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic,BoldItalicFont=*-BoldItalic]
+\setsansfont{LibertinusSans}[Extension=.otf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic]
+\setmonofont{LibertinusMono-Regular.otf}[Scale=0.9]
+\usepackage{polyglossia}
+\setdefaultlanguage{russian}
+\usepackage{xcolor,booktabs,tabularx,array,ragged2e,fancyhdr}
+\usepackage[unicode,colorlinks=true]{hyperref}
+\definecolor{ink}{HTML}{1E3039}
+\definecolor{accent}{HTML}{126866}
+\definecolor{muted}{HTML}{455D61}
+\hypersetup{linkcolor=accent,urlcolor=accent,pdftitle={Сравнение молекул по SMILES. Научный харнесс с MCP},
+ pdfsubject={Задание A02},pdfauthor={Гордиенко Иван Алексеевич}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{muted}Научный харнесс для сравнения молекул}
+\fancyhead[R]{\small\sffamily\color{muted}Задание A02}
+\fancyfoot[R]{\small\sffamily\color{muted}\thepage}
+\renewcommand{\headrulewidth}{0.25pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\setlength{\tabcolsep}{5pt}
+\setlength{\emergencystretch}{1.2em}\renewcommand{\arraystretch}{1.20}
+\newcommand{\heading}[1]{\par\addvspace{8pt}{\sffamily\bfseries\color{accent}\fontsize{15}{18}\selectfont #1\par}\nobreak}
+\newcommand{\pagetitle}[1]{{\sffamily\bfseries\color{ink}\fontsize{24}{27}\selectfont #1\par}\vspace{1pt}}
+\newcommand{\captionline}[1]{\par\addvspace{4pt}{\small\sffamily\bfseries\color{muted}#1\par}\nobreak}
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+\begin{document}
+\color{ink}
+\pagetitle{Сравнение молекул по SMILES}
+{\large Научный харнесс на Python с двумя инструментами MCP\par}
+{\sffamily\color{muted}Гордиенко Иван Алексеевич · ФИИ МГУ · 516 МС\par}
+
+\heading{Задача и критерий ответа}
+Одна молекула допускает несколько записей SMILES. Например, \texttt{CCO} и \texttt{OCC} задают этанол. Агент получает запрос на сравнение и два поля, A и B. Если хотя бы одна строка не разбирается по правилам ввода, ответ — \texttt{invalid}. Для двух корректных строк агент сравнивает полные стандартные InChIKey. Равенство даёт \texttt{same}, различие — \texttt{different}. Это определение учитывает нормализацию Standard InChI. Так, нейтральная и цвиттер-ионная записи глицина в паре A02-04 получили один ключ.
+
+\heading{Как работает харнесс}
+Агент следует фиксированной инструкции. Для её поиска служит \texttt{list\_skills}, для чтения — \texttt{load\_skill(compare)}. Поля A и B обрабатываются по очереди. Сначала \texttt{smiles\_to\_inchi} строит Standard InChI, затем \texttt{inchi\_to\_inchikey} вычисляет ключ. Обе функции используют RDKit и адаптированы из сервера преподавателя. Сервер работает в отдельном процессе. Клиент передаёт ему сообщения JSON-RPC через стандартные потоки ввода и вывода по протоколу MCP.\textsuperscript{1}
+
+\heading{Проверка на 30 парах}
+В наборе по десять пар каждого класса. Предварительную ручную разметку сверили в RDKit. Агент получает только входные данные. Метки и пояснения используются при оценке. Доля правильных ответов равна числу совпадений с разметкой, делённому на 30. Макро-F1 — среднее F1 трёх классов с одинаковым весом.
+
+\captionline{Таблица 1. Результаты на одних и тех же парах}
+\begin{tabularx}{\linewidth}{@{}Y r r r@{}}
+\toprule
+\textbf{Способ сравнения} & \textbf{Верно} & \textbf{Доля} & \textbf{Макро-F1}\\
+\midrule
+Агент, инструкция загружается на каждой паре & 30/30 & 100\,\% & 1,000\\
+Агент, инструкция загружается один раз & 30/30 & 100\,\% & 1,000\\
+Одна сессия Codex без инструментов & 30/30 & 100\,\% & 1,000\\
+Сравнение первых 14 символов ключей & 24/30 & 80\,\% & 0,780\\
+\bottomrule
+\end{tabularx}
+
+Языковая модель получила все 30 пар одним пакетом, без эталонных ответов и примеров. Оценён один сохранённый ответ. На этом наборе агент и модель достигли одинаковой точности. Преимущество агента для проверки результата — журнал вызовов и воспроизводимый ключ для каждой валидной структуры.
+
+\newpage
+\pagetitle{Длина цепочки и причины ошибок}
+\heading{Сколько действий нужно после запроса?}
+Одним действием считали поиск инструкции, её загрузку или вызов химического инструмента. Установление соединения и получение списка инструментов относятся к запуску процесса. При первой некорректной строке агент завершает сравнение, поэтому длина цепочки зависит от того, в каком поле встретилась ошибка.
+
+\captionline{Таблица 2. Загрузка инструкции для каждой новой пары}
+\begin{tabularx}{\linewidth}{@{}Y r r r@{}}
+\toprule
+\textbf{Вход} & \textbf{Пар} & \textbf{Действий на пару} & \textbf{Всего}\\
+\midrule
+Некорректное поле A & 5 & $2+1=3$ & 15\\
+Поле A корректно, поле B некорректно & 5 & $2+2+1=5$ & 25\\
+Оба поля корректны & 20 & $2+2+2=6$ & 120\\
+\midrule
+\textbf{Весь набор} & \textbf{30} & \textbf{В среднем 5,33} & \textbf{160}\\
+\bottomrule
+\end{tabularx}
+
+Для 30 пар потребовались 100 химических вызовов. Поиск и чтение инструкции на каждой паре добавили ещё 60 действий. При кэшировании инструкции на весь набор осталось два обращения к ней, итого \textbf{102 действия}, или 3,40 на пару. Медианная длина цепочки снизилась с шести действий до четырёх. Экономия составила 58 действий (36,25\,\%) при тех же 30 правильных ответах.
+
+\heading{Что потерял укороченный ключ}
+Все шесть ошибок правила по первым 14 символам — переход из \texttt{different} в \texttt{same}. Оно объединило две пары с разными изотопными метками и четыре пары, различающиеся стереохимией, включая геометрию двойной связи. Первый блок стандартного InChIKey описывает основные структурные слои. В проверенных примерах различия проявляются в следующем блоке.\textsuperscript{2}
+
+Например, у двух форм аланина в A02-07 один первый блок \texttt{QNAYBMKLOCPYGJ}, хотя в SMILES противоположны метки \texttt{@@} и \texttt{@} при том же порядке атомов. Агент различил эти формы по полным ключам. В A02-26 короткое правило объединило обычную и тяжёлую воду.
+
+\heading{Как ограничены риски}
+Содержимое A и B передаётся только парсеру SMILES. Пробелы, свободный текст, подписи после структуры и строки длиннее 256 символов отклоняются. Поэтому просьба написать стихотворение в A02-10 даёт \texttt{invalid}. Агент загружает инструкцию с фиксированным именем и вызывает только два разрешённых химических инструмента. Лимит в шесть действий и тайм-аут ограничивают работу на одной паре. Сбой инструмента фиксируется как техническая ошибка отдельно от оценки структуры.
+
+{\small\color{muted}
+\textsuperscript{1} Model Context Protocol, спецификация от 18.06.2025.
+\href{https://modelcontextprotocol.io/specification/2025-06-18/basic/transports}{Transports, раздел stdio}.\\
+\textsuperscript{2} InChI Trust. \href{https://www.inchi-trust.org/download/104/InChI_TechMan.pdf\#page=57}{InChI Technical Manual, раздел об InChIKey}.}
+\end{document}
